@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-11-28T19:42:15.892Z",
+  "generated_at": "2026-11-29T06:21:34.303Z",
   "source_run": "github-actions-scraper",
-  "catalog_hash": "376dd1e623c6958d0797a070959b1ec043464beb",
+  "catalog_hash": "c6ff6b41a1a761d31c8d36d6d5aa42d71ef47b85",
   "counts": {
     "nuovi": 1,
-    "aggiornati": 44
+    "aggiornati": 45
   },
   "nuovi": [
     {
-      "id": "linkedin-orfani-guerra-sicilia-agente-di-vendita-orsella-ingoglia",
-      "nome": "Agente di vendita — Orsella ingoglia",
-      "tipo": "categoria_protetta",
-      "ente": "LinkedIn — Orfani di guerra equiparati",
-      "link_ufficiale": "https://it.linkedin.com/jobs/view/agente-di-vendita-4496028639",
+      "id": "gazzetta-via-concorsipubblici-localita-sondrio-occupazione-istruttore-direttivo-amministrativo-contabile-posti",
+      "nome": "Località Sondrio Occupazione istruttore direttivo amministrativo contabile Posti 1",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/sondrio",
       "data_pubblicazione": "",
-      "fonte_scraper": "linkedin-orfani-guerra-sicilia",
-      "hash_contenuto": "fc61b2dca67ad865204f7237de0b289f3f1e0c9a",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "245392bb00903e63b3408e63eda35a11aff11c1f",
       "notifica_topics": [
-        "categorie_protette"
+        "concorsi_pubblici"
       ]
     }
   ],
@@ -452,6 +452,19 @@
       ]
     },
     {
+      "id": "gazzetta-via-concorsipubblici-comune-di-tirano-1-istruttore-direttivo-amministrativo-contabile",
+      "nome": "Comune di Tirano, 1 istruttore direttivo amministrativo – contabile",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-tirano-concorso-istruttore-direttivo-amministrativo-contabile-sondrio-2026",
+      "data_pubblicazione": "2026-11-28",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "549aa2257214a3c50a6e803a09539eed0ebda255",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    },
+    {
       "id": "linkedin-orfani-guerra-messina-concorso-pubblico-per-titoli-per-l-assunzione-di-42-atleti-nei-gruppi-sportivi-p",
       "nome": "Concorso pubblico, per titoli, per l’assunzione di 42 atleti nei gruppi sportivi “Polizia di Stato–Fiamme Oro”, indetto in data 22 ottobre 2026. — Dipartimento della Funzione Pubblica",
       "tipo": "categoria_protetta",
@@ -602,6 +615,10 @@
     },
     {
       "source": "linkedin-orfani-guerra-messina",
+      "message": "HTTP 429"
+    },
+    {
+      "source": "linkedin-orfani-guerra-sicilia",
       "message": "HTTP 429"
     }
   ]
