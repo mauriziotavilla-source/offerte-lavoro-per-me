@@ -1,26 +1,12 @@
 {
-  "generated_at": "2026-11-29T06:21:34.303Z",
+  "generated_at": "2026-11-29T20:07:12.434Z",
   "source_run": "github-actions-scraper",
   "catalog_hash": "c6ff6b41a1a761d31c8d36d6d5aa42d71ef47b85",
   "counts": {
-    "nuovi": 1,
-    "aggiornati": 45
+    "nuovi": 0,
+    "aggiornati": 44
   },
-  "nuovi": [
-    {
-      "id": "gazzetta-via-concorsipubblici-localita-sondrio-occupazione-istruttore-direttivo-amministrativo-contabile-posti",
-      "nome": "Località Sondrio Occupazione istruttore direttivo amministrativo contabile Posti 1",
-      "tipo": "concorso",
-      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/sondrio",
-      "data_pubblicazione": "",
-      "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "245392bb00903e63b3408e63eda35a11aff11c1f",
-      "notifica_topics": [
-        "concorsi_pubblici"
-      ]
-    }
-  ],
+  "nuovi": [],
   "aggiornati": [
     {
       "id": "linkedin-orfani-guerra-messina-abarc-selezione-pubblica-per-titoli-per-la-formulazione-della-graduatoria-d-isti",
@@ -447,19 +433,6 @@
       "data_pubblicazione": "2026-12-26",
       "fonte_scraper": "concorsipubblici-sicilia",
       "hash_contenuto": "89f58e1a11386f837073a7c5406154ce0949162b",
-      "notifica_topics": [
-        "concorsi_pubblici"
-      ]
-    },
-    {
-      "id": "gazzetta-via-concorsipubblici-comune-di-tirano-1-istruttore-direttivo-amministrativo-contabile",
-      "nome": "Comune di Tirano, 1 istruttore direttivo amministrativo – contabile",
-      "tipo": "concorso",
-      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-tirano-concorso-istruttore-direttivo-amministrativo-contabile-sondrio-2026",
-      "data_pubblicazione": "2026-11-28",
-      "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "549aa2257214a3c50a6e803a09539eed0ebda255",
       "notifica_topics": [
         "concorsi_pubblici"
       ]
