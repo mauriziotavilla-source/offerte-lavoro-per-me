@@ -1,12 +1,26 @@
 {
-  "generated_at": "2026-11-29T20:07:12.434Z",
+  "generated_at": "2026-11-30T07:01:32.661Z",
   "source_run": "github-actions-scraper",
-  "catalog_hash": "c6ff6b41a1a761d31c8d36d6d5aa42d71ef47b85",
+  "catalog_hash": "a10aaa4133abf4742bc94b446459aad93acdd603",
   "counts": {
-    "nuovi": 0,
+    "nuovi": 1,
     "aggiornati": 44
   },
-  "nuovi": [],
+  "nuovi": [
+    {
+      "id": "gazzetta-via-concorsipubblici-localita-sondrio-occupazione-istruttore-amministrativo-posti-1",
+      "nome": "Località Sondrio Occupazione istruttore amministrativo Posti 1",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/sondrio",
+      "data_pubblicazione": "",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "fa5df3a1f43b60ea5c622dafac715c23757feea6",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    }
+  ],
   "aggiornati": [
     {
       "id": "linkedin-orfani-guerra-messina-abarc-selezione-pubblica-per-titoli-per-la-formulazione-della-graduatoria-d-isti",
@@ -464,6 +478,19 @@
       ]
     },
     {
+      "id": "concorsipubblici-sicilia-conservatorio-di-musica-antonio-scontrino-di-trapani-1-assistente-amministrativo",
+      "nome": "Conservatorio di Musica Antonio Scontrino di Trapani, 1 assistente amministrativo",
+      "tipo": "concorso",
+      "ente": "ConcorsiPubblici.com - Sicilia",
+      "link_ufficiale": "https://www.concorsipubblici.com/conservatorio-di-musica-scontrino-di-trapani-concorso-assistente-amministrativo-trapani-2026-0",
+      "data_pubblicazione": "2026-11-29",
+      "fonte_scraper": "concorsipubblici-sicilia",
+      "hash_contenuto": "4233c26b0454063f88e94493cfd193b546049801",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    },
+    {
       "id": "linkedin-lavoro-messina-contabile-ls-medical",
       "nome": "Contabile — LS MEDICAL",
       "tipo": "lavoro",
@@ -550,19 +577,6 @@
       "data_pubblicazione": "",
       "fonte_scraper": "linkedin-orfani-guerra-messina",
       "hash_contenuto": "f1ded6767978af6c57ae6139df91f9166df82636",
-      "notifica_topics": [
-        "categorie_protette"
-      ]
-    },
-    {
-      "id": "linkedin-orfani-guerra-messina-tecnico-a-di-laboratorio-metalmeccanico-archimede-agenzia-per-il-lavoro-filiale-",
-      "nome": "TECNICO/a DI LABORATORIO METALMECCANICO — Archimede - Agenzia per il lavoro -filiale di Udine",
-      "tipo": "categoria_protetta",
-      "ente": "LinkedIn — Orfani di guerra equiparati",
-      "link_ufficiale": "https://it.linkedin.com/jobs/view/tecnico-a-di-laboratorio-metalmeccanico-at-archimede-agenzia-per-il-lavoro-filiale-di-udine-4479719007",
-      "data_pubblicazione": "",
-      "fonte_scraper": "linkedin-orfani-guerra-messina",
-      "hash_contenuto": "29df2d6aee43127e187c430d1e092971f2a1e3f1",
       "notifica_topics": [
         "categorie_protette"
       ]
