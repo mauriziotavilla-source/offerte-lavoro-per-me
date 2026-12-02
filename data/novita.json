@@ -1,231 +1,36 @@
 {
-  "generated_at": "2026-12-01T01:26:42.732Z",
+  "generated_at": "2026-12-02T01:37:59.545Z",
   "source_run": "github-actions-scraper",
-  "catalog_hash": "a3446d45a74d564b49cc988c13ad4b287cb655cc",
+  "catalog_hash": "7145a7de12cd76508cf7e6d95bc34a78de96787d",
   "counts": {
-    "nuovi": 17,
-    "aggiornati": 45
+    "nuovi": 2,
+    "aggiornati": 47
   },
   "nuovi": [
     {
-      "id": "linkedin-orfani-guerra-messina-accademia-di-belle-arti-di-reggio-calabria-bando-docenza-esterna-a-contratto-per",
-      "nome": "Accademia di Belle Arti di Reggio Calabria - Bando docenza esterna a contratto per la disciplina di Design dell'Accessorio Biennio a.a. 2026-2027 — Dipartimento della Funzione Pubblica",
-      "tipo": "categoria_protetta",
-      "ente": "LinkedIn — Orfani di guerra equiparati",
-      "link_ufficiale": "https://it.linkedin.com/jobs/view/accademia-di-belle-arti-di-reggio-calabria-bando-docenza-esterna-a-contratto-per-la-disciplina-di-design-dell-accessorio-biennio-a-a-2026-2027-at-dipartimento-della-funzione-pubblica-4493872895",
-      "data_pubblicazione": "",
-      "fonte_scraper": "linkedin-orfani-guerra-messina",
-      "hash_contenuto": "0558f71155c4bca85f57acf30e91e60d3ad29e9c",
-      "notifica_topics": [
-        "categorie_protette"
-      ]
-    },
-    {
-      "id": "linkedin-orfani-guerra-sicilia-assistant-director-of-people-culture-san-domenico-palace-taormina-a-four-seasons",
-      "nome": "Assistant Director of People & Culture - San Domenico Palace, Taormina, a Four Seasons Hotel — San Domenico Palace, Taormina, a Four Seasons Hotel",
-      "tipo": "categoria_protetta",
-      "ente": "LinkedIn — Orfani di guerra equiparati",
-      "link_ufficiale": "https://it.linkedin.com/jobs/view/assistant-director-of-people-culture-san-domenico-palace-taormina-a-four-seasons-hotel-at-san-domenico-palace-taormina-a-four-seasons-hotel-4496305893",
-      "data_pubblicazione": "",
-      "fonte_scraper": "linkedin-orfani-guerra-sicilia",
-      "hash_contenuto": "524c447c62af1c48d0902dcd482fbc76c10c6827",
-      "notifica_topics": [
-        "categorie_protette"
-      ]
-    },
-    {
-      "id": "gazzetta-via-concorsipubblici-camera-di-commercio-industria-artigianato-e-agricoltura-di-pordenone-udine-1-ist",
-      "nome": "Camera di Commercio Industria Artigianato e Agricoltura di Pordenone Udine, 1 Istruttore",
+      "id": "gazzetta-via-concorsipubblici-comune-di-tavernerio-1-istruttore-contabile",
+      "nome": "Comune di Tavernerio, 1 Istruttore contabile",
       "tipo": "concorso",
       "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/camera-di-commercio-industria-artigianato-e-agricoltura-di-pordenone-udine-concorso-istruttore-1",
-      "data_pubblicazione": "2026-12-30",
+      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-tavernerio-concorso-istruttore-contabile-como-2026",
+      "data_pubblicazione": "2026-12-31",
       "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "b54a8f9c60cb45f3e1b477d920d4efd3efb183e6",
+      "hash_contenuto": "8b3bb9a2f054a68ff94b13e662bcfbc60aa687a4",
       "notifica_topics": [
         "concorsi_pubblici"
       ]
     },
     {
-      "id": "linkedin-orfani-guerra-sicilia-chef-de-partie-season-2027-villa-sant-andrea-a-belmond-hotel-belmond",
-      "nome": "Chef de Partie | Season 2027 | Villa Sant'Andrea, a Belmond Hotel — Belmond",
-      "tipo": "categoria_protetta",
-      "ente": "LinkedIn — Orfani di guerra equiparati",
-      "link_ufficiale": "https://it.linkedin.com/jobs/view/chef-de-partie-season-2027-villa-sant-andrea-a-belmond-hotel-at-belmond-4495993042",
-      "data_pubblicazione": "",
-      "fonte_scraper": "linkedin-orfani-guerra-sicilia",
-      "hash_contenuto": "621ff9aa573d5d2dbc2de6b9297134be0114f57c",
-      "notifica_topics": [
-        "categorie_protette"
-      ]
-    },
-    {
-      "id": "gazzetta-via-concorsipubblici-comune-di-calcinato-1-istruttore-amministrativo",
-      "nome": "Comune di Calcinato, 1 Istruttore Amministrativo",
+      "id": "gazzetta-via-concorsipubblici-localita-como-occupazione-istruttore-contabile-posti-1",
+      "nome": "Località Como Occupazione istruttore contabile Posti 1",
       "tipo": "concorso",
       "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-calcinato-concorso-istruttore-amministrativo-brescia-2026-0",
-      "data_pubblicazione": "2026-12-27",
-      "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "6c44e2f09acb7496161cdd021fdf5e202991cbdc",
-      "notifica_topics": [
-        "concorsi_pubblici"
-      ]
-    },
-    {
-      "id": "gazzetta-via-concorsipubblici-comune-di-caldogno-1-istruttore-amministrativo-contabile",
-      "nome": "Comune di Caldogno, 1 Istruttore Amministrativo Contabile",
-      "tipo": "concorso",
-      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-caldogno-concorso-riservato-istruttore-amministrativo-contabile-vicenza-2026",
-      "data_pubblicazione": "2026-12-30",
-      "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "3232a66b1554b291457a976d19a926bd9848614f",
-      "notifica_topics": [
-        "concorsi_pubblici"
-      ]
-    },
-    {
-      "id": "gazzetta-via-concorsipubblici-comune-di-loreto-1-operatore-amministrativo-esperto",
-      "nome": "Comune di Loreto, 1 Operatore Amministrativo Esperto",
-      "tipo": "concorso",
-      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-loreto-concorso-operatore-amministrativo-ancona-2026",
-      "data_pubblicazione": "2026-12-27",
-      "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "410600f18d939dca92f390e02d920970a3ab58f6",
-      "notifica_topics": [
-        "concorsi_pubblici"
-      ]
-    },
-    {
-      "id": "gazzetta-via-concorsipubblici-comune-di-rodano-operatori-esperti-profilo-professionale-amministrativo",
-      "nome": "Comune di Rodano, Operatori Esperti – profilo professionale amministrativo",
-      "tipo": "concorso",
-      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-rodano-concorso-operatore-amministrativo-milano-2027",
-      "data_pubblicazione": "2027-01-15",
-      "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "d5d5664ba1cc586636ab22ed0459c34e8405013a",
-      "notifica_topics": [
-        "concorsi_pubblici"
-      ]
-    },
-    {
-      "id": "gazzetta-via-concorsipubblici-comunita-montana-alburni-concorso-per-2-operatori-amministrativi-a-tempo-indeter",
-      "nome": "Comunità Montana Alburni, concorso per 2 operatori amministrativi a tempo indeterminato",
-      "tipo": "concorso",
-      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/comunita-montana-alburni-concorso-operatore-amministrativo-salerno-2026",
-      "data_pubblicazione": "2026-12-30",
-      "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "e478eb27a6598ff7e9900a697861fcb27b1064c2",
-      "notifica_topics": [
-        "concorsi_pubblici"
-      ]
-    },
-    {
-      "id": "linkedin-orfani-guerra-messina-junior-bartender-marco-pistone-hospitality-management",
-      "nome": "Junior Bartender — Marco Pistone | Hospitality Management",
-      "tipo": "categoria_protetta",
-      "ente": "LinkedIn — Orfani di guerra equiparati",
-      "link_ufficiale": "https://it.linkedin.com/jobs/view/junior-bartender-4495296242",
-      "data_pubblicazione": "",
-      "fonte_scraper": "linkedin-orfani-guerra-messina",
-      "hash_contenuto": "dd8e44c6f151dbbc4a68306ac4c707972a1837af",
-      "notifica_topics": [
-        "categorie_protette"
-      ]
-    },
-    {
-      "id": "gazzetta-via-concorsipubblici-localita-ancona-occupazione-operatore-amministrativo-posti-1",
-      "nome": "Località Ancona Occupazione operatore amministrativo Posti 1",
-      "tipo": "concorso",
-      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/ancona",
+      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/como",
       "data_pubblicazione": "",
       "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "0319ba57984a366b1ebbbbac3d15b52159550104",
+      "hash_contenuto": "f69097ee0737f317c46f6332c6add6645e3db324",
       "notifica_topics": [
         "concorsi_pubblici"
-      ]
-    },
-    {
-      "id": "gazzetta-via-concorsipubblici-localita-bologna-occupazione-istruttore-amministrativo-contabile-posti-1",
-      "nome": "Località Bologna Occupazione istruttore amministrativo contabile Posti 1",
-      "tipo": "concorso",
-      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/bologna",
-      "data_pubblicazione": "",
-      "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "2054fe15e1adb6c272fee104268e5038129ae3a0",
-      "notifica_topics": [
-        "concorsi_pubblici"
-      ]
-    },
-    {
-      "id": "gazzetta-via-concorsipubblici-localita-brescia-occupazione-istruttore-amministrativo-posti-1",
-      "nome": "Località Brescia Occupazione istruttore amministrativo Posti 1",
-      "tipo": "concorso",
-      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/brescia",
-      "data_pubblicazione": "",
-      "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "6c867f84e67e7984a3ceadaefed3cf93250053c5",
-      "notifica_topics": [
-        "concorsi_pubblici"
-      ]
-    },
-    {
-      "id": "gazzetta-via-concorsipubblici-localita-pordenone-occupazione-istruttore-amministrativo-posti-1",
-      "nome": "Località Pordenone Occupazione istruttore amministrativo Posti 1",
-      "tipo": "concorso",
-      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/pordenone",
-      "data_pubblicazione": "",
-      "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "531680c766c033028561ca1ea6968e3f8f10a0d6",
-      "notifica_topics": [
-        "concorsi_pubblici"
-      ]
-    },
-    {
-      "id": "linkedin-orfani-guerra-sicilia-produttore-assicurativo-autonomo",
-      "nome": "Produttore assicurativo — Autonomo",
-      "tipo": "categoria_protetta",
-      "ente": "LinkedIn — Orfani di guerra equiparati",
-      "link_ufficiale": "https://it.linkedin.com/jobs/view/produttore-assicurativo-4490853755",
-      "data_pubblicazione": "",
-      "fonte_scraper": "linkedin-orfani-guerra-sicilia",
-      "hash_contenuto": "82870851735a73b856d59807520c869f7ec007da",
-      "notifica_topics": [
-        "categorie_protette"
-      ]
-    },
-    {
-      "id": "gazzetta-via-concorsipubblici-unione-dei-comuni-savena-idice-1-istruttore-amministrativo-contabile",
-      "nome": "Unione dei Comuni Savena – Idice, 1 Istruttore amministrativo contabile",
-      "tipo": "concorso",
-      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/unione-dei-comuni-savena-idice-concorso-istruttore-amministrativo-contabile-bologna-2027",
-      "data_pubblicazione": "2027-01-04",
-      "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "229c4e3556b123ada1883a4a334670aff2897c6c",
-      "notifica_topics": [
-        "concorsi_pubblici"
-      ]
-    },
-    {
-      "id": "linkedin-lavoro-messina-warehouse-data-entry-intern-stagione-2027-timeo-villa-sant-andrea-belmond",
-      "nome": "Warehouse Data Entry Intern | Stagione 2027 | Timeo & Villa Sant'Andrea — Belmond",
-      "tipo": "lavoro",
-      "ente": "LinkedIn",
-      "link_ufficiale": "https://it.linkedin.com/jobs/view/warehouse-data-entry-intern-stagione-2027-timeo-villa-sant-andrea-at-belmond-4495980786",
-      "data_pubblicazione": "",
-      "fonte_scraper": "linkedin-lavoro-messina",
-      "hash_contenuto": "4dcbf4fbe9fd10f80002042f4c93ef888b8a5214",
-      "notifica_topics": [
-        "offerte_lavoro"
       ]
     }
   ],
@@ -612,10 +417,10 @@
       "nome": "Chef de Partie, Michelin starred Restaurant | season 2027 | Grand Hotel Timeo — Belmond",
       "tipo": "categoria_protetta",
       "ente": "LinkedIn — Orfani di guerra equiparati",
-      "link_ufficiale": "https://it.linkedin.com/jobs/view/chef-de-partie-michelin-starred-restaurant-season-2027-grand-hotel-timeo-at-belmond-4495938128",
+      "link_ufficiale": "https://it.linkedin.com/jobs/view/chef-de-partie-michelin-starred-restaurant-season-2027-grand-hotel-timeo-at-belmond-4495317426",
       "data_pubblicazione": "",
       "fonte_scraper": "linkedin-orfani-guerra-sicilia",
-      "hash_contenuto": "bb650c85569fa041f65e88dd9b1f62e6f50f9d56",
+      "hash_contenuto": "67f1a2c2c5066c67da430860b92b8c0741ebed5b",
       "notifica_topics": [
         "categorie_protette"
       ]
@@ -647,14 +452,40 @@
       ]
     },
     {
+      "id": "concorsipubblici-sicilia-comune-di-capo-d-orlando-1-revisore-contabile",
+      "nome": "Comune di Capo D’Orlando, 1 revisore contabile",
+      "tipo": "concorso",
+      "ente": "ConcorsiPubblici.com - Sicilia",
+      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-capo-dorlando-concorso-revisore-contabile-messina-2026",
+      "data_pubblicazione": "2026-11-30",
+      "fonte_scraper": "concorsipubblici-sicilia",
+      "hash_contenuto": "83927e919ced4f181fc659149ec6def1b4b1ee16",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    },
+    {
       "id": "gazzetta-via-concorsipubblici-comune-di-genova-19-istruttori-amministrativi",
       "nome": "Comune di Genova, 19 Istruttori Amministrativi",
       "tipo": "concorso",
       "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-genova-concorso-istruttore-amministrativo-genova-2026-1",
-      "data_pubblicazione": "2026-12-30",
+      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-genova-concorso-istruttore-amministrativo-genova-2026-0",
+      "data_pubblicazione": "2026-12-24",
       "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "f3cd15984cf3b93c05e222174588d5d700fe3805",
+      "hash_contenuto": "600d9f43e9bcbb2a27d7d5c7dbbf5b71dbf97f25",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    },
+    {
+      "id": "gazzetta-via-concorsipubblici-comune-di-leggiuno-1-istruttore-amministrativo",
+      "nome": "Comune di Leggiuno, 1 Istruttore Amministrativo",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-leggiuno-concorso-istruttore-amministrativo-varese-2026",
+      "data_pubblicazione": "2026-12-01",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "ef6a62633896aee1ce17500f7f08d6589c60bcaa",
       "notifica_topics": [
         "concorsi_pubblici"
       ]
@@ -667,7 +498,20 @@
       "link_ufficiale": "https://www.concorsipubblici.com/comune-di-ragalna-concorso-istruttore-amministrativo-contabile-catania-2026",
       "data_pubblicazione": "2026-12-01",
       "fonte_scraper": "concorsipubblici-sicilia",
-      "hash_contenuto": "a51fcecc98f011d056bfd1c7cb428411b6b45a76",
+      "hash_contenuto": "ba1c5d61a5879049df63e827e900223b50d7037d",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    },
+    {
+      "id": "concorsipubblici-sicilia-comune-di-ragalna-1-istruttore-amministrativo-contabile",
+      "nome": "Comune di Ragalna, 1 istruttore amministrativo contabile",
+      "tipo": "concorso",
+      "ente": "ConcorsiPubblici.com - Sicilia",
+      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-ragalna-concorso-istruttore-amministrativo-contabile-catania-2026-0",
+      "data_pubblicazione": "2026-12-01",
+      "fonte_scraper": "concorsipubblici-sicilia",
+      "hash_contenuto": "e8b9724a58f31592089644f0f6622fed7347d10c",
       "notifica_topics": [
         "concorsi_pubblici"
       ]
@@ -722,19 +566,6 @@
       "hash_contenuto": "34adac31180214c01a7167e4dab1f24cf2589bb2",
       "notifica_topics": [
         "offerte_lavoro"
-      ]
-    },
-    {
-      "id": "linkedin-orfani-guerra-sicilia-direttore-tecnico-di-cantiere-palazzo-parigi-hotel-grand-spa",
-      "nome": "DIRETTORE TECNICO DI CANTIERE — Palazzo Parigi Hotel & Grand Spa",
-      "tipo": "categoria_protetta",
-      "ente": "LinkedIn — Orfani di guerra equiparati",
-      "link_ufficiale": "https://it.linkedin.com/jobs/view/direttore-tecnico-di-cantiere-at-palazzo-parigi-hotel-grand-spa-4430424255",
-      "data_pubblicazione": "",
-      "fonte_scraper": "linkedin-orfani-guerra-sicilia",
-      "hash_contenuto": "1e10c5cb279200f3196be3d2a9a7c03c3cb3f0f7",
-      "notifica_topics": [
-        "categorie_protette"
       ]
     },
     {
@@ -816,5 +647,18 @@
       ]
     }
   ],
-  "errori_fonti": []
+  "errori_fonti": [
+    {
+      "source": "linkedin-lavoro-messina",
+      "message": "HTTP 429"
+    },
+    {
+      "source": "linkedin-orfani-guerra-messina",
+      "message": "HTTP 429"
+    },
+    {
+      "source": "linkedin-orfani-guerra-sicilia",
+      "message": "HTTP 429"
+    }
+  ]
 }
