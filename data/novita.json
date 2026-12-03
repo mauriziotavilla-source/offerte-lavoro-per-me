@@ -1,34 +1,177 @@
 {
-  "generated_at": "2026-12-02T01:37:59.545Z",
+  "generated_at": "2026-12-03T06:35:38.202Z",
   "source_run": "github-actions-scraper",
-  "catalog_hash": "7145a7de12cd76508cf7e6d95bc34a78de96787d",
+  "catalog_hash": "8249121a4cee0765c05cae0c152fc2cf88a1fa4c",
   "counts": {
-    "nuovi": 2,
-    "aggiornati": 47
+    "nuovi": 13,
+    "aggiornati": 44
   },
   "nuovi": [
     {
-      "id": "gazzetta-via-concorsipubblici-comune-di-tavernerio-1-istruttore-contabile",
-      "nome": "Comune di Tavernerio, 1 Istruttore contabile",
+      "id": "gazzetta-via-concorsipubblici-azienda-pubblica-di-servizi-alla-persona-casa-di-riposo-mosca-1-collaboratore-am",
+      "nome": "Azienda Pubblica di Servizi alla persona casa di Riposo Mosca, 1 collaboratore amministrativo professionale",
       "tipo": "concorso",
       "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-tavernerio-concorso-istruttore-contabile-como-2026",
+      "link_ufficiale": "https://www.concorsipubblici.com/casa-di-riposo-mosca-concorso-collaboratore-amministrativo-professionale-perugia-2026",
       "data_pubblicazione": "2026-12-31",
       "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "8b3bb9a2f054a68ff94b13e662bcfbc60aa687a4",
+      "hash_contenuto": "caf361328e2ecf53d522e5a1bad35a4a280bfdc2",
       "notifica_topics": [
         "concorsi_pubblici"
       ]
     },
     {
-      "id": "gazzetta-via-concorsipubblici-localita-como-occupazione-istruttore-contabile-posti-1",
-      "nome": "Località Como Occupazione istruttore contabile Posti 1",
+      "id": "gazzetta-via-concorsipubblici-comune-di-besnate-1-operatore-amministrativo-esperto",
+      "nome": "Comune di Besnate, 1 Operatore Amministrativo Esperto",
       "tipo": "concorso",
       "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/como",
+      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-besnate-concorso-operatore-amministrativo-varese-2026",
+      "data_pubblicazione": "2026-12-02",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "ae35926356635abc15fbcce28903778cf48a1d6a",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    },
+    {
+      "id": "gazzetta-via-concorsipubblici-comune-di-como-1-istruttore-amministrativo",
+      "nome": "Comune di Como, 1 Istruttore amministrativo",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-como-concorso-istruttore-amministrativo-como-2026-1",
+      "data_pubblicazione": "2026-12-31",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "115510a442dee58841616e8cb2de73caf0c5d06c",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    },
+    {
+      "id": "gazzetta-via-concorsipubblici-comune-di-como-5-istruttore-amministrativo",
+      "nome": "Comune di Como, 5 Istruttore amministrativo",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-como-concorso-istruttore-amministrativo-como-2026-0",
+      "data_pubblicazione": "2026-12-31",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "a79b0a359f1f84fa660e07e2b2d67a15c22dc423",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    },
+    {
+      "id": "gazzetta-via-concorsipubblici-comune-di-santa-giustina-in-colle-1-istruttore-amministrativo",
+      "nome": "Comune di Santa Giustina in Colle, 1 Istruttore Amministrativo",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-santa-giustina-colle-concorso-istruttore-amministrativo-padova-2026",
+      "data_pubblicazione": "2026-12-02",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "6fc330d94cb859060a5cfd1065fa0197a039589f",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    },
+    {
+      "id": "gazzetta-via-concorsipubblici-comune-di-vicenza-1-collaboratore-amministrativo",
+      "nome": "Comune di Vicenza, 1 Collaboratore amministrativo",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-vicenza-concorso-collaboratore-amministrativo-vicenza-2026",
+      "data_pubblicazione": "2026-12-28",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "66b5bec8a5ac28687f128cacedd939af988f0d07",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    },
+    {
+      "id": "concorsipubblici-sicilia-localita-catania-occupazione-istruttore-amministrativo-contabile-posti-1",
+      "nome": "Località Catania Occupazione istruttore amministrativo contabile Posti 1",
+      "tipo": "concorso",
+      "ente": "ConcorsiPubblici.com - Sicilia",
+      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/catania",
+      "data_pubblicazione": "",
+      "fonte_scraper": "concorsipubblici-sicilia",
+      "hash_contenuto": "4a090d59c628c227888c7aeb49132d9f97164a51",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    },
+    {
+      "id": "gazzetta-via-concorsipubblici-localita-catanzaro-occupazione-istruttore-amministrativo-posti-1",
+      "nome": "Località Catanzaro Occupazione istruttore amministrativo Posti 1",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/catanzaro",
       "data_pubblicazione": "",
       "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "f69097ee0737f317c46f6332c6add6645e3db324",
+      "hash_contenuto": "ac4a434b9f515ad5d760f54db2bb7def2222577e",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    },
+    {
+      "id": "gazzetta-via-concorsipubblici-localita-perugia-occupazione-collaboratore-amministrativo-professionale-posti-1",
+      "nome": "Località Perugia Occupazione collaboratore amministrativo professionale Posti 1",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/perugia",
+      "data_pubblicazione": "",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "77db159c406db63bae73837e0ff67c6e59281e50",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    },
+    {
+      "id": "gazzetta-via-concorsipubblici-localita-salerno-occupazione-operatore-amministrativo-posti-2",
+      "nome": "Località Salerno Occupazione operatore amministrativo Posti 2",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/salerno",
+      "data_pubblicazione": "",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "17793581404498c7bdba11cf6e191d9a1669757e",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    },
+    {
+      "id": "gazzetta-via-concorsipubblici-localita-varese-occupazione-operatore-amministrativo-posti-1",
+      "nome": "Località Varese Occupazione operatore amministrativo Posti 1",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/varese",
+      "data_pubblicazione": "",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "393c8c6fa580dfb346bfce3ae67819ba1d521b80",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    },
+    {
+      "id": "gazzetta-via-concorsipubblici-localita-vicenza-occupazione-collaboratore-amministrativo-posti-1",
+      "nome": "Località Vicenza Occupazione collaboratore amministrativo Posti 1",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/vicenza",
+      "data_pubblicazione": "",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "c850249f02f15810614c70aeb0505508a4e399d8",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    },
+    {
+      "id": "gazzetta-via-concorsipubblici-provincia-di-catanzaro-1-istruttore-amministratore",
+      "nome": "Provincia di Catanzaro, 1 istruttore amministratore",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/provincia-di-catanzaro-concorso-riservato-istruttore-amministrativo-catanzaro-2026-0",
+      "data_pubblicazione": "2026-12-31",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "66cc69e769d6d3f0e3dd7a091f34a44c4c4b8535",
       "notifica_topics": [
         "concorsi_pubblici"
       ]
@@ -452,19 +595,6 @@
       ]
     },
     {
-      "id": "concorsipubblici-sicilia-comune-di-capo-d-orlando-1-revisore-contabile",
-      "nome": "Comune di Capo D’Orlando, 1 revisore contabile",
-      "tipo": "concorso",
-      "ente": "ConcorsiPubblici.com - Sicilia",
-      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-capo-dorlando-concorso-revisore-contabile-messina-2026",
-      "data_pubblicazione": "2026-11-30",
-      "fonte_scraper": "concorsipubblici-sicilia",
-      "hash_contenuto": "83927e919ced4f181fc659149ec6def1b4b1ee16",
-      "notifica_topics": [
-        "concorsi_pubblici"
-      ]
-    },
-    {
       "id": "gazzetta-via-concorsipubblici-comune-di-genova-19-istruttori-amministrativi",
       "nome": "Comune di Genova, 19 Istruttori Amministrativi",
       "tipo": "concorso",
@@ -478,19 +608,6 @@
       ]
     },
     {
-      "id": "gazzetta-via-concorsipubblici-comune-di-leggiuno-1-istruttore-amministrativo",
-      "nome": "Comune di Leggiuno, 1 Istruttore Amministrativo",
-      "tipo": "concorso",
-      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-leggiuno-concorso-istruttore-amministrativo-varese-2026",
-      "data_pubblicazione": "2026-12-01",
-      "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "ef6a62633896aee1ce17500f7f08d6589c60bcaa",
-      "notifica_topics": [
-        "concorsi_pubblici"
-      ]
-    },
-    {
       "id": "concorsipubblici-sicilia-comune-di-ragalna-1-istruttore-amministrativo-contabile",
       "nome": "Comune di Ragalna, 1 istruttore amministrativo contabile",
       "tipo": "concorso",
@@ -499,19 +616,6 @@
       "data_pubblicazione": "2026-12-01",
       "fonte_scraper": "concorsipubblici-sicilia",
       "hash_contenuto": "ba1c5d61a5879049df63e827e900223b50d7037d",
-      "notifica_topics": [
-        "concorsi_pubblici"
-      ]
-    },
-    {
-      "id": "concorsipubblici-sicilia-comune-di-ragalna-1-istruttore-amministrativo-contabile",
-      "nome": "Comune di Ragalna, 1 istruttore amministrativo contabile",
-      "tipo": "concorso",
-      "ente": "ConcorsiPubblici.com - Sicilia",
-      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-ragalna-concorso-istruttore-amministrativo-contabile-catania-2026-0",
-      "data_pubblicazione": "2026-12-01",
-      "fonte_scraper": "concorsipubblici-sicilia",
-      "hash_contenuto": "e8b9724a58f31592089644f0f6622fed7347d10c",
       "notifica_topics": [
         "concorsi_pubblici"
       ]
