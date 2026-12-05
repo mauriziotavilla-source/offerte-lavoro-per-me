@@ -1,12 +1,52 @@
 {
-  "generated_at": "2026-12-05T06:44:21.667Z",
+  "generated_at": "2026-12-05T20:03:11.420Z",
   "source_run": "github-actions-scraper",
-  "catalog_hash": "29bd9f8f689e92abcb138b1d13294726658e2a84",
+  "catalog_hash": "a05d0f5120557bc8dac513556b28581f46601d63",
   "counts": {
-    "nuovi": 0,
+    "nuovi": 3,
     "aggiornati": 44
   },
-  "nuovi": [],
+  "nuovi": [
+    {
+      "id": "gazzetta-via-concorsipubblici-azienda-usl-di-viterbo-3-collaboratore-amministrativo-professionale",
+      "nome": "Azienda USL di Viterbo, 3 collaboratore amministrativo professionale",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/azienda-unita-sanitaria-locale-di-viterbo-concorso-collaboratore-amministrativo-professionale-2",
+      "data_pubblicazione": "2026-12-31",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "ac1d2cf84e16244eba77aa8541dc0f6b717d12b7",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    },
+    {
+      "id": "gazzetta-via-concorsipubblici-localita-como-occupazione-istruttore-amministrativo-posti-5",
+      "nome": "Località Como Occupazione istruttore amministrativo Posti 5",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/como",
+      "data_pubblicazione": "",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "27afe656c700895d5eb801e19e061fae01c48be1",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    },
+    {
+      "id": "gazzetta-via-concorsipubblici-localita-viterbo-occupazione-collaboratore-amministrativo-professionale-posti-3",
+      "nome": "Località Viterbo Occupazione collaboratore amministrativo professionale Posti 3",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/viterbo",
+      "data_pubblicazione": "",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "b6427bfbe09e6b6b58dc3d3cc8a94210fba977a7",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    }
+  ],
   "aggiornati": [
     {
       "id": "linkedin-orfani-guerra-messina-abarc-selezione-pubblica-per-titoli-per-la-formulazione-della-graduatoria-d-isti",
