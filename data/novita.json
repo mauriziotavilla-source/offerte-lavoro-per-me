@@ -1,52 +1,12 @@
 {
-  "generated_at": "2026-12-05T20:03:11.420Z",
+  "generated_at": "2026-12-06T06:32:11.028Z",
   "source_run": "github-actions-scraper",
-  "catalog_hash": "a05d0f5120557bc8dac513556b28581f46601d63",
+  "catalog_hash": "c8b5e455917d9d6502e9b19f15e3185e79a5ab46",
   "counts": {
-    "nuovi": 3,
-    "aggiornati": 44
+    "nuovi": 0,
+    "aggiornati": 43
   },
-  "nuovi": [
-    {
-      "id": "gazzetta-via-concorsipubblici-azienda-usl-di-viterbo-3-collaboratore-amministrativo-professionale",
-      "nome": "Azienda USL di Viterbo, 3 collaboratore amministrativo professionale",
-      "tipo": "concorso",
-      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/azienda-unita-sanitaria-locale-di-viterbo-concorso-collaboratore-amministrativo-professionale-2",
-      "data_pubblicazione": "2026-12-31",
-      "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "ac1d2cf84e16244eba77aa8541dc0f6b717d12b7",
-      "notifica_topics": [
-        "concorsi_pubblici"
-      ]
-    },
-    {
-      "id": "gazzetta-via-concorsipubblici-localita-como-occupazione-istruttore-amministrativo-posti-5",
-      "nome": "Località Como Occupazione istruttore amministrativo Posti 5",
-      "tipo": "concorso",
-      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/como",
-      "data_pubblicazione": "",
-      "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "27afe656c700895d5eb801e19e061fae01c48be1",
-      "notifica_topics": [
-        "concorsi_pubblici"
-      ]
-    },
-    {
-      "id": "gazzetta-via-concorsipubblici-localita-viterbo-occupazione-collaboratore-amministrativo-professionale-posti-3",
-      "nome": "Località Viterbo Occupazione collaboratore amministrativo professionale Posti 3",
-      "tipo": "concorso",
-      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/viterbo",
-      "data_pubblicazione": "",
-      "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "b6427bfbe09e6b6b58dc3d3cc8a94210fba977a7",
-      "notifica_topics": [
-        "concorsi_pubblici"
-      ]
-    }
-  ],
+  "nuovi": [],
   "aggiornati": [
     {
       "id": "linkedin-orfani-guerra-messina-abarc-selezione-pubblica-per-titoli-per-la-formulazione-della-graduatoria-d-isti",
@@ -111,19 +71,6 @@
       "hash_contenuto": "d768736d17b12397d3ded66036a0e87d8803ba77",
       "notifica_topics": [
         "offerte_lavoro"
-      ]
-    },
-    {
-      "id": "linkedin-orfani-guerra-messina-addetto-a-segreteria-id-110236-afol-milano-agenzia-per-la-formazione-l-orientame",
-      "nome": "ADDETTO/A SEGRETERIA (ID-110236) — AFOL Milano -Agenzia per la formazione, l'orientamento e il lavoro",
-      "tipo": "categoria_protetta",
-      "ente": "LinkedIn — Orfani di guerra equiparati",
-      "link_ufficiale": "https://it.linkedin.com/jobs/view/addetto-a-segreteria-id-110236-at-afol-milano-agenzia-per-la-formazione-l-orientamento-e-il-lavoro-4468798888",
-      "data_pubblicazione": "",
-      "fonte_scraper": "linkedin-orfani-guerra-messina",
-      "hash_contenuto": "9c876397a236a6648ddb0c3111b2cb1ef12fbda4",
-      "notifica_topics": [
-        "categorie_protette"
       ]
     },
     {
