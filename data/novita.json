@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-06T20:01:44.288Z",
+  "generated_at": "2026-12-07T07:01:01.713Z",
   "source_run": "github-actions-scraper",
-  "catalog_hash": "c8b5e455917d9d6502e9b19f15e3185e79a5ab46",
+  "catalog_hash": "9dced116c5e1a9da9b9291f99d5f1fbc1493a1a5",
   "counts": {
     "nuovi": 0,
-    "aggiornati": 43
+    "aggiornati": 40
   },
   "nuovi": [],
   "aggiornati": [
@@ -108,45 +108,6 @@
       "data_pubblicazione": "",
       "fonte_scraper": "linkedin-orfani-guerra-sicilia",
       "hash_contenuto": "578f8e43054eb24393a3d545b987ccbfad1baeb4",
-      "notifica_topics": [
-        "categorie_protette"
-      ]
-    },
-    {
-      "id": "linkedin-orfani-guerra-sicilia-agente-di-commercio-monomandatario-industria-golmar",
-      "nome": "Agente di Commercio Monomandatario | Industria — Golmar",
-      "tipo": "categoria_protetta",
-      "ente": "LinkedIn — Orfani di guerra equiparati",
-      "link_ufficiale": "https://it.linkedin.com/jobs/view/agente-di-commercio-monomandatario-industria-at-golmar-4480399972",
-      "data_pubblicazione": "",
-      "fonte_scraper": "linkedin-orfani-guerra-sicilia",
-      "hash_contenuto": "3ec8201fe711e35e2414081344acaaec06c51e44",
-      "notifica_topics": [
-        "categorie_protette"
-      ]
-    },
-    {
-      "id": "linkedin-orfani-guerra-messina-agente-di-commercio-monomandatario-industria-golmar",
-      "nome": "Agente di Commercio Monomandatario | Industria — Golmar",
-      "tipo": "categoria_protetta",
-      "ente": "LinkedIn — Orfani di guerra equiparati",
-      "link_ufficiale": "https://it.linkedin.com/jobs/view/agente-di-commercio-monomandatario-industria-at-golmar-4481217137",
-      "data_pubblicazione": "",
-      "fonte_scraper": "linkedin-orfani-guerra-messina",
-      "hash_contenuto": "3533d89a9e37deb24dbf6eb3b0e03eaee3117cd9",
-      "notifica_topics": [
-        "categorie_protette"
-      ]
-    },
-    {
-      "id": "linkedin-orfani-guerra-messina-agente-di-commercio-monomandatario-industria-golmar",
-      "nome": "Agente di Commercio Monomandatario | Industria — Golmar",
-      "tipo": "categoria_protetta",
-      "ente": "LinkedIn — Orfani di guerra equiparati",
-      "link_ufficiale": "https://it.linkedin.com/jobs/view/agente-di-commercio-monomandatario-industria-at-golmar-4481203734",
-      "data_pubblicazione": "",
-      "fonte_scraper": "linkedin-orfani-guerra-messina",
-      "hash_contenuto": "d782269757ae68d8a8b6c1fbb3ffb8d32b81e847",
       "notifica_topics": [
         "categorie_protette"
       ]
