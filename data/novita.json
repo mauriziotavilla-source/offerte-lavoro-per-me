@@ -1,12 +1,104 @@
 {
-  "generated_at": "2026-12-07T07:01:01.713Z",
+  "generated_at": "2026-12-08T01:33:16.245Z",
   "source_run": "github-actions-scraper",
-  "catalog_hash": "9dced116c5e1a9da9b9291f99d5f1fbc1493a1a5",
+  "catalog_hash": "6424591b1be7a6121614ca17003cc1753ff3dfa2",
   "counts": {
-    "nuovi": 0,
-    "aggiornati": 40
+    "nuovi": 7,
+    "aggiornati": 41
   },
-  "nuovi": [],
+  "nuovi": [
+    {
+      "id": "gazzetta-via-concorsipubblici-azienda-unita-sanitaria-locale-di-ferrara-6-posti-di-assistente-amministrativo",
+      "nome": "Azienda Unità Sanitaria Locale di Ferrara, 6 posti di assistente amministrativo",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/azienda-unita-sanitaria-locale-di-ferrara-concorso-riservato-assistente-amministrativo-ferrara-2027",
+      "data_pubblicazione": "2027-01-04",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "b4012c272db26983a1a25b3bda7b928017f54954",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    },
+    {
+      "id": "gazzetta-via-concorsipubblici-comune-di-tignale-1-istruttore-contabile",
+      "nome": "Comune di Tignale, 1 Istruttore contabile",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-tignale-concorso-istruttore-contabile-brescia-2027",
+      "data_pubblicazione": "2027-01-04",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "0cc46137f2546b1549de0956c060dd6b75ed48b5",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    },
+    {
+      "id": "gazzetta-via-concorsipubblici-localita-brescia-occupazione-istruttore-contabile-posti-1",
+      "nome": "Località Brescia Occupazione istruttore contabile Posti 1",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/brescia",
+      "data_pubblicazione": "",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "67206de89fa6af9f57a9bab4713539f619ea3b86",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    },
+    {
+      "id": "gazzetta-via-concorsipubblici-localita-ferrara-occupazione-assistente-amministrativo-posti-6",
+      "nome": "Località Ferrara Occupazione assistente amministrativo Posti 6",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/ferrara",
+      "data_pubblicazione": "",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "d6a4694fcd7a20c4d7a3786149a8ce1ad6634666",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    },
+    {
+      "id": "gazzetta-via-concorsipubblici-localita-modena-occupazione-istruttore-amministrativo-posti-1",
+      "nome": "Località Modena Occupazione istruttore amministrativo Posti 1",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/modena",
+      "data_pubblicazione": "",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "b7f49fd6366cd5038abc3efb8ab97cac1eb8896a",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    },
+    {
+      "id": "gazzetta-via-concorsipubblici-provincia-di-asti-1-istruttore-amministrativo-contabile",
+      "nome": "Provincia di Asti, 1 Istruttore Amministrativo-Contabile",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/provincia-di-asti-concorso-istruttore-amministrativo-contabile-asti-2027",
+      "data_pubblicazione": "2027-01-11",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "6e114564f3e3ce4d135730fa5a2e5385ae153605",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    },
+    {
+      "id": "gazzetta-via-concorsipubblici-unione-delle-terre-d-argine-1-istruttore-amministrativo",
+      "nome": "Unione delle Terre d’Argine, 1 Istruttore Amministrativo",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/unione-delle-terre-dargine-avviso-istruttore-amministrativo-modena-2027",
+      "data_pubblicazione": "2027-01-07",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "18293d8b85e87231674901f050c77f08c1d29ffe",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    }
+  ],
   "aggiornati": [
     {
       "id": "linkedin-orfani-guerra-messina-abarc-selezione-pubblica-per-titoli-per-la-formulazione-della-graduatoria-d-isti",
@@ -134,6 +226,19 @@
       "data_pubblicazione": "2026-12-11",
       "fonte_scraper": "gazzetta-via-concorsipubblici",
       "hash_contenuto": "25d4dfb45e8a1437760e66bf4433a1550d81c452",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    },
+    {
+      "id": "gazzetta-via-concorsipubblici-agenzia-territoriale-per-la-casa-del-piemonte-sud-1-istruttore-amministrativo",
+      "nome": "Agenzia Territoriale per la casa del Piemonte Sud, 1 Istruttore Amministrativo",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/agenzia-territoriale-la-casa-del-piemonte-sud-concorso-istruttore-amministrativo-alessandria-2026",
+      "data_pubblicazione": "2026-12-07",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "4fbaa013065c7fa6f1b96fe7935ef035eeb1c97c",
       "notifica_topics": [
         "concorsi_pubblici"
       ]
