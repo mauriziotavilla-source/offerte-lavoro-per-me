@@ -1,12 +1,52 @@
 {
-  "generated_at": "2026-12-10T13:41:08.277Z",
+  "generated_at": "2026-12-11T08:59:17.915Z",
   "source_run": "github-actions-scraper",
-  "catalog_hash": "f8b9de7e3f7d61b214c6756870e223681cf00b68",
+  "catalog_hash": "7044234bd17d3d5449883078a51005aa8c7b01ae",
   "counts": {
-    "nuovi": 0,
-    "aggiornati": 41
+    "nuovi": 3,
+    "aggiornati": 40
   },
-  "nuovi": [],
+  "nuovi": [
+    {
+      "id": "gazzetta-via-concorsipubblici-comune-di-forli-1-istruttore-amministrativo-contabile",
+      "nome": "Comune di Forli’, 1 Istruttore amministrativo contabile",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-forli-concorso-istruttore-amministrativo-contabile-forli-cesena-2027",
+      "data_pubblicazione": "2027-01-08",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "3ef0348ce0f5853f3ff4733368d282fd3aab5e5c",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    },
+    {
+      "id": "gazzetta-via-concorsipubblici-localita-pavia-occupazione-istruttore-amministrativo-posti-2",
+      "nome": "Località Pavia Occupazione istruttore amministrativo Posti 2",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/pavia",
+      "data_pubblicazione": "",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "7e368623f6fe1961e86b24200a3d47f14ed1ea68",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    },
+    {
+      "id": "gazzetta-via-concorsipubblici-provincia-di-pavia-1-istruttore-amministrativo",
+      "nome": "Provincia di Pavia, 1 Istruttore Amministrativo",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/provincia-di-pavia-concorso-istruttore-amministrativo-pavia-2027",
+      "data_pubblicazione": "2027-01-11",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "6efca5b78e22ba9f3d4b45cf0ba1a766e4e35b6f",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    }
+  ],
   "aggiornati": [
     {
       "id": "linkedin-orfani-guerra-messina-abarc-selezione-pubblica-per-titoli-per-la-formulazione-della-graduatoria-d-isti",
@@ -394,19 +434,6 @@
       "data_pubblicazione": "2026-12-26",
       "fonte_scraper": "concorsipubblici-sicilia",
       "hash_contenuto": "89f58e1a11386f837073a7c5406154ce0949162b",
-      "notifica_topics": [
-        "concorsi_pubblici"
-      ]
-    },
-    {
-      "id": "gazzetta-via-concorsipubblici-comune-di-vezzano-ligure-1-istruttore-amministrativo",
-      "nome": "Comune di Vezzano Ligure , 1 Istruttore Amministrativo",
-      "tipo": "concorso",
-      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-vezzano-ligure-concorso-istruttore-amministrativo-la-spezia-2026",
-      "data_pubblicazione": "2026-12-09",
-      "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "e54864f3efa7de5b14d64232ec69653a816ffc42",
       "notifica_topics": [
         "concorsi_pubblici"
       ]
