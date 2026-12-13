@@ -1,39 +1,27 @@
 {
-  "generated_at": "2026-12-12T21:46:37.339Z",
+  "generated_at": "2026-12-13T12:21:43.498Z",
   "source_run": "github-actions-scraper",
-  "catalog_hash": "cb8d28a062c82b3910a29a93d73df81a88d020b2",
+  "catalog_hash": "1e415a43a67676bf3522dea0dd021ac90faa6ecb",
   "counts": {
-    "nuovi": 0,
-    "aggiornati": 39
+    "nuovi": 1,
+    "aggiornati": 37
   },
-  "nuovi": [],
+  "nuovi": [
+    {
+      "id": "gazzetta-via-concorsipubblici-localita-modena-occupazione-istruttore-amministrativo-contabile-posti-1",
+      "nome": "Località Modena Occupazione istruttore amministrativo contabile Posti 1",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/modena",
+      "data_pubblicazione": "",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "27125cb2cf422930e3caa960b124dc3d05bc0c73",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    }
+  ],
   "aggiornati": [
-    {
-      "id": "linkedin-orfani-guerra-messina-abarc-selezione-pubblica-per-titoli-per-la-formulazione-della-graduatoria-d-isti",
-      "nome": "ABARC - Selezione pubblica, per titoli, per la formulazione della graduatoria d’Istituto per l’A.A. 2026/2027 per contratti a TD - AFAM 119 Teoria, storia e metodo dei Mass Media — Dipartimento della Funzione Pubblica",
-      "tipo": "categoria_protetta",
-      "ente": "LinkedIn — Orfani di guerra equiparati",
-      "link_ufficiale": "https://it.linkedin.com/jobs/view/abarc-selezione-pubblica-per-titoli-per-la-formulazione-della-graduatoria-d%E2%80%99istituto-per-l%E2%80%99a-a-2026-2027-per-contratti-a-td-afam-119-teoria-storia-e-metodo-dei-mass-media-at-dipartimento-della-funzione-pubblica-4471202708",
-      "data_pubblicazione": "",
-      "fonte_scraper": "linkedin-orfani-guerra-messina",
-      "hash_contenuto": "a1ef4d3771cc25d751d9364a19fb29981a19ad1c",
-      "notifica_topics": [
-        "categorie_protette"
-      ]
-    },
-    {
-      "id": "linkedin-orfani-guerra-messina-abarc-selezione-pubblica-per-titoli-per-la-formulazione-della-graduatoria-d-isti",
-      "nome": "ABARC - Selezione pubblica, per titoli, per la formulazione della graduatoria d’Istituto per l’A.A. 2026/2027 per contratti a TD - AFAM087 Design del prodotto — Dipartimento della Funzione Pubblica",
-      "tipo": "categoria_protetta",
-      "ente": "LinkedIn — Orfani di guerra equiparati",
-      "link_ufficiale": "https://it.linkedin.com/jobs/view/abarc-selezione-pubblica-per-titoli-per-la-formulazione-della-graduatoria-d%E2%80%99istituto-per-l%E2%80%99a-a-2026-2027-per-contratti-a-td-afam087-design-del-prodotto-at-dipartimento-della-funzione-pubblica-4471214363",
-      "data_pubblicazione": "",
-      "fonte_scraper": "linkedin-orfani-guerra-messina",
-      "hash_contenuto": "4279cbcab707e11cbd808715d3bf6dd90c231528",
-      "notifica_topics": [
-        "categorie_protette"
-      ]
-    },
     {
       "id": "linkedin-orfani-guerra-sicilia-account-manager-alleanza-assicurazioni-s-p-a",
       "nome": "Account manager — ALLEANZA ASSICURAZIONI S.P.A.",
@@ -165,6 +153,19 @@
       ]
     },
     {
+      "id": "gazzetta-via-concorsipubblici-azienda-pubblica-di-servizi-alla-persona-giorgio-gasparini-1-istruttore-direttiv",
+      "nome": "Azienda Pubblica di Servizi alla Persona Giorgio Gasparini, 1 Istruttore Direttivo Contabile",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/azienda-pubblica-di-servizi-alla-persona-giorgio-gasparini-di-vignola-concorso-istruttore-direttivo",
+      "data_pubblicazione": "2026-12-12",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "aaf265c8d2f427de98ecb94f9674cca702957c39",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    },
+    {
       "id": "linkedin-orfani-guerra-sicilia-bando-di-concorso-a-tempo-pieno-ed-indeterminato-di-un-docente-afam-010-corno-di",
       "nome": "BANDO DI CONCORSO A TEMPO PIENO ED INDETERMINATO DI UN DOCENTE AFAM 010 CORNO — Dipartimento della Funzione Pubblica",
       "tipo": "categoria_protetta",
@@ -277,19 +278,6 @@
       "data_pubblicazione": "",
       "fonte_scraper": "linkedin-orfani-guerra-messina",
       "hash_contenuto": "2402dadad77ede23db90603debc311fe4dedfdea",
-      "notifica_topics": [
-        "categorie_protette"
-      ]
-    },
-    {
-      "id": "linkedin-orfani-guerra-messina-chef-de-partie-season-2027-grand-hotel-timeo-a-belmond-hotel-belmond",
-      "nome": "Chef de Partie | season 2027 | Grand Hotel Timeo, a Belmond Hotel — Belmond",
-      "tipo": "categoria_protetta",
-      "ente": "LinkedIn — Orfani di guerra equiparati",
-      "link_ufficiale": "https://it.linkedin.com/jobs/view/chef-de-partie-season-2027-grand-hotel-timeo-a-belmond-hotel-at-belmond-4475979089",
-      "data_pubblicazione": "",
-      "fonte_scraper": "linkedin-orfani-guerra-messina",
-      "hash_contenuto": "757652cd9f17feb2fb1e93860dbba9a56e24608f",
       "notifica_topics": [
         "categorie_protette"
       ]
@@ -451,19 +439,6 @@
       ]
     },
     {
-      "id": "linkedin-orfani-guerra-sicilia-n-1-incarico-di-ricerca-ai-sensi-dell-art-22-ter-della-legge-240-2010-della-dura",
-      "nome": "n. 1 incarico di ricerca, ai sensi dell’art. 22-ter della legge 240/2010, della durata di n. 12 mesi TUTOR prof. Giuseppa Tamburello- Codice Concorso: I-RIC 29-2026 — Dipartimento della Funzione Pubblica",
-      "tipo": "categoria_protetta",
-      "ente": "LinkedIn — Orfani di guerra equiparati",
-      "link_ufficiale": "https://it.linkedin.com/jobs/view/n-1-incarico-di-ricerca-ai-sensi-dell%E2%80%99art-22-ter-della-legge-240-2010-della-durata-di-n-12-mesi-tutor-prof-giuseppa-tamburello-codice-concorso-i-ric-29-2026-at-dipartimento-della-funzione-pubblica-4472180855",
-      "data_pubblicazione": "",
-      "fonte_scraper": "linkedin-orfani-guerra-sicilia",
-      "hash_contenuto": "0908d09fd5c064ed7c3c2aa1cec41d7f2e42f187",
-      "notifica_topics": [
-        "categorie_protette"
-      ]
-    },
-    {
       "id": "linkedin-orfani-guerra-messina-operaio-specializzato-tecnico-audio-luci-allestimenti-bricolage-manutenzione-mcc",
       "nome": "Operaio specializzato tecnico audio luci , allestimenti, bricolage. manutenzione — Mcc service",
       "tipo": "categoria_protetta",
@@ -513,6 +488,19 @@
       "hash_contenuto": "6ff444f136deff1dc5f75a7e460c617de7a6d7a5",
       "notifica_topics": [
         "categorie_protette"
+      ]
+    },
+    {
+      "id": "gazzetta-via-concorsipubblici-unione-comuni-modenesi-area-nord-1-istruttore-amministrativo-contabile",
+      "nome": "Unione Comuni Modenesi Area Nord, 1 Istruttore Amministrativo Contabile",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/unione-comuni-modenesi-area-nord-concorso-istruttore-amministrativo-contabile-modena-2026",
+      "data_pubblicazione": "2026-12-12",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "d71ae1ec97c957c76424caee3cb2b7e884f86858",
+      "notifica_topics": [
+        "concorsi_pubblici"
       ]
     }
   ],
