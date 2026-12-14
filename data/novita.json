@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-13T12:21:43.498Z",
+  "generated_at": "2026-12-14T07:28:42.367Z",
   "source_run": "github-actions-scraper",
-  "catalog_hash": "1e415a43a67676bf3522dea0dd021ac90faa6ecb",
+  "catalog_hash": "c71995820a0e0414bff00373decab61284d664f1",
   "counts": {
     "nuovi": 1,
-    "aggiornati": 37
+    "aggiornati": 34
   },
   "nuovi": [
     {
-      "id": "gazzetta-via-concorsipubblici-localita-modena-occupazione-istruttore-amministrativo-contabile-posti-1",
-      "nome": "Località Modena Occupazione istruttore amministrativo contabile Posti 1",
+      "id": "gazzetta-via-concorsipubblici-localita-modena-occupazione-istruttore-amministrativo-posti-1",
+      "nome": "Località Modena Occupazione istruttore amministrativo Posti 1",
       "tipo": "concorso",
       "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
       "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/modena",
       "data_pubblicazione": "",
       "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "27125cb2cf422930e3caa960b124dc3d05bc0c73",
+      "hash_contenuto": "b7f49fd6366cd5038abc3efb8ab97cac1eb8896a",
       "notifica_topics": [
         "concorsi_pubblici"
       ]
@@ -150,19 +150,6 @@
       "hash_contenuto": "911ab427d2d54233929f6fc89bc9de411d626b9e",
       "notifica_topics": [
         "categorie_protette"
-      ]
-    },
-    {
-      "id": "gazzetta-via-concorsipubblici-azienda-pubblica-di-servizi-alla-persona-giorgio-gasparini-1-istruttore-direttiv",
-      "nome": "Azienda Pubblica di Servizi alla Persona Giorgio Gasparini, 1 Istruttore Direttivo Contabile",
-      "tipo": "concorso",
-      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/azienda-pubblica-di-servizi-alla-persona-giorgio-gasparini-di-vignola-concorso-istruttore-direttivo",
-      "data_pubblicazione": "2026-12-12",
-      "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "aaf265c8d2f427de98ecb94f9674cca702957c39",
-      "notifica_topics": [
-        "concorsi_pubblici"
       ]
     },
     {
@@ -475,32 +462,6 @@
       "hash_contenuto": "f1ded6767978af6c57ae6139df91f9166df82636",
       "notifica_topics": [
         "categorie_protette"
-      ]
-    },
-    {
-      "id": "linkedin-orfani-guerra-messina-tecnico-a-di-laboratorio-metalmeccanico-archimede-agenzia-per-il-lavoro-filiale-",
-      "nome": "TECNICO/a DI LABORATORIO METALMECCANICO — Archimede - Agenzia per il lavoro -filiale di Udine",
-      "tipo": "categoria_protetta",
-      "ente": "LinkedIn — Orfani di guerra equiparati",
-      "link_ufficiale": "https://it.linkedin.com/jobs/view/tecnico-a-di-laboratorio-metalmeccanico-at-archimede-agenzia-per-il-lavoro-filiale-di-udine-4480332978",
-      "data_pubblicazione": "",
-      "fonte_scraper": "linkedin-orfani-guerra-messina",
-      "hash_contenuto": "6ff444f136deff1dc5f75a7e460c617de7a6d7a5",
-      "notifica_topics": [
-        "categorie_protette"
-      ]
-    },
-    {
-      "id": "gazzetta-via-concorsipubblici-unione-comuni-modenesi-area-nord-1-istruttore-amministrativo-contabile",
-      "nome": "Unione Comuni Modenesi Area Nord, 1 Istruttore Amministrativo Contabile",
-      "tipo": "concorso",
-      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/unione-comuni-modenesi-area-nord-concorso-istruttore-amministrativo-contabile-modena-2026",
-      "data_pubblicazione": "2026-12-12",
-      "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "d71ae1ec97c957c76424caee3cb2b7e884f86858",
-      "notifica_topics": [
-        "concorsi_pubblici"
       ]
     }
   ],
