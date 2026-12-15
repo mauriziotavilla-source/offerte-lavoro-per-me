@@ -1,40 +1,118 @@
 {
-  "generated_at": "2026-12-14T07:28:42.367Z",
+  "generated_at": "2026-12-15T09:44:26.928Z",
   "source_run": "github-actions-scraper",
-  "catalog_hash": "c71995820a0e0414bff00373decab61284d664f1",
+  "catalog_hash": "3088b3a5161b6aeca288ecdd36a43eeaba38792e",
   "counts": {
-    "nuovi": 1,
-    "aggiornati": 34
+    "nuovi": 8,
+    "aggiornati": 32
   },
   "nuovi": [
     {
-      "id": "gazzetta-via-concorsipubblici-localita-modena-occupazione-istruttore-amministrativo-posti-1",
-      "nome": "Località Modena Occupazione istruttore amministrativo Posti 1",
+      "id": "regione-sicilia-l68-enti-pubblici-messina-avvisi-l-68-mese-di-dicembre-2026-enti-pubblici-signed-pdf-cpi-messina",
+      "nome": "avvisi_l.68_mese_di_dicembre_2026_enti_pubblici_signed.pdf (CPI Messina)",
+      "tipo": "categoria_protetta",
+      "ente": "Regione Siciliana — Avviamenti art. 18 (CPI Messina)",
+      "link_ufficiale": "https://www.regione.sicilia.it/system/files/2026-12/avvisi_l.68_mese_di_dicembre_2026_enti_pubblici_signed.pdf",
+      "data_pubblicazione": "",
+      "fonte_scraper": "regione-sicilia-l68-enti-pubblici-messina",
+      "hash_contenuto": "771cba539e12307d60b49de695178d1f0d5c6b23",
+      "notifica_topics": [
+        "categorie_protette"
+      ]
+    },
+    {
+      "id": "gazzetta-via-concorsipubblici-comune-di-tricesimo-1-istruttore-amministrativo-contabile",
+      "nome": "Comune di Tricesimo, 1 istruttore amministrativo contabile",
       "tipo": "concorso",
       "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/modena",
+      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-tricesimo-concorso-istruttore-amministrativo-contabile-udine-2027",
+      "data_pubblicazione": "2027-01-11",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "007a3de0f2b17ce08b993a5d99dea2bdcab76278",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    },
+    {
+      "id": "gazzetta-via-concorsipubblici-comunita-montana-alburni-concorso-per-2-istruttori-amministrativi-part-time-a-te",
+      "nome": "Comunità Montana Alburni, concorso per 2 istruttori amministrativi part-time a tempo indeterminato",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/comunita-montana-alburni-concorso-istruttore-amministrativo-salerno-2027",
+      "data_pubblicazione": "2027-01-13",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "742fb5a60362abcb16399e9af06744f85426eb51",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    },
+    {
+      "id": "gazzetta-via-concorsipubblici-localita-brescia-occupazione-istruttore-amministrativo-contabile-posti-1",
+      "nome": "Località Brescia Occupazione istruttore amministrativo contabile Posti 1",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/brescia",
       "data_pubblicazione": "",
       "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "b7f49fd6366cd5038abc3efb8ab97cac1eb8896a",
+      "hash_contenuto": "657510db2edb87bb080e5fd506a2e18abba3830e",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    },
+    {
+      "id": "gazzetta-via-concorsipubblici-localita-firenze-occupazione-collaboratore-amministrativo-posti-1",
+      "nome": "Località Firenze Occupazione collaboratore amministrativo Posti 1",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/firenze",
+      "data_pubblicazione": "",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "e4b0a26eadfec5e3e5cb8de08690f3b96f9e45da",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    },
+    {
+      "id": "gazzetta-via-concorsipubblici-localita-salerno-occupazione-istruttore-amministrativo-posti-2",
+      "nome": "Località Salerno Occupazione istruttore amministrativo Posti 2",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/salerno",
+      "data_pubblicazione": "",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "572092beb5f0a32a80363a2dd98bf6a172962e03",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    },
+    {
+      "id": "gazzetta-via-concorsipubblici-localita-trento-occupazione-collaboratore-amministrativo-posti-1",
+      "nome": "Località Trento Occupazione collaboratore amministrativo Posti 1",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/trento",
+      "data_pubblicazione": "",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "0fb308b54468b1f7247622185f877193661c11fb",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    },
+    {
+      "id": "gazzetta-via-concorsipubblici-localita-udine-occupazione-istruttore-amministrativo-contabile-posti-1",
+      "nome": "Località Udine Occupazione istruttore amministrativo contabile Posti 1",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/udine",
+      "data_pubblicazione": "",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "9683f3dabd18cccc4a45f7de81d43512e73a3bb7",
       "notifica_topics": [
         "concorsi_pubblici"
       ]
     }
   ],
   "aggiornati": [
-    {
-      "id": "linkedin-orfani-guerra-sicilia-account-manager-alleanza-assicurazioni-s-p-a",
-      "nome": "Account manager — ALLEANZA ASSICURAZIONI S.P.A.",
-      "tipo": "categoria_protetta",
-      "ente": "LinkedIn — Orfani di guerra equiparati",
-      "link_ufficiale": "https://it.linkedin.com/jobs/view/account-manager-at-alleanza-assicurazioni-s-p-a-4481853259",
-      "data_pubblicazione": "",
-      "fonte_scraper": "linkedin-orfani-guerra-sicilia",
-      "hash_contenuto": "6d86e0ac84e9a084a00b92000b681844f3c2bae0",
-      "notifica_topics": [
-        "categorie_protette"
-      ]
-    },
     {
       "id": "linkedin-orfani-guerra-messina-addett-vendite-cx-team-member-foot-locker",
       "nome": "Addett* Vendite (CX Team Member) — Foot Locker",
@@ -59,19 +137,6 @@
       "hash_contenuto": "d768736d17b12397d3ded66036a0e87d8803ba77",
       "notifica_topics": [
         "offerte_lavoro"
-      ]
-    },
-    {
-      "id": "linkedin-orfani-guerra-sicilia-agente-di-commercio-messina-reca-italia-srl",
-      "nome": "Agente di commercio - Messina — RECA Italia Srl",
-      "tipo": "categoria_protetta",
-      "ente": "LinkedIn — Orfani di guerra equiparati",
-      "link_ufficiale": "https://it.linkedin.com/jobs/view/agente-di-commercio-messina-at-reca-italia-srl-4474180450",
-      "data_pubblicazione": "",
-      "fonte_scraper": "linkedin-orfani-guerra-sicilia",
-      "hash_contenuto": "efe219ac6956e8227dbf11145f075f8c1c3f0ed2",
-      "notifica_topics": [
-        "categorie_protette"
       ]
     },
     {
