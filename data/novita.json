@@ -1,112 +1,138 @@
 {
-  "generated_at": "2026-12-15T09:44:26.928Z",
+  "generated_at": "2026-12-16T05:42:06.052Z",
   "source_run": "github-actions-scraper",
-  "catalog_hash": "3088b3a5161b6aeca288ecdd36a43eeaba38792e",
+  "catalog_hash": "ac837e0d053d3bd01ec6bf753e7c8a2d4006f0c6",
   "counts": {
-    "nuovi": 8,
+    "nuovi": 10,
     "aggiornati": 32
   },
   "nuovi": [
     {
-      "id": "regione-sicilia-l68-enti-pubblici-messina-avvisi-l-68-mese-di-dicembre-2026-enti-pubblici-signed-pdf-cpi-messina",
-      "nome": "avvisi_l.68_mese_di_dicembre_2026_enti_pubblici_signed.pdf (CPI Messina)",
-      "tipo": "categoria_protetta",
-      "ente": "Regione Siciliana — Avviamenti art. 18 (CPI Messina)",
-      "link_ufficiale": "https://www.regione.sicilia.it/system/files/2026-12/avvisi_l.68_mese_di_dicembre_2026_enti_pubblici_signed.pdf",
-      "data_pubblicazione": "",
-      "fonte_scraper": "regione-sicilia-l68-enti-pubblici-messina",
-      "hash_contenuto": "771cba539e12307d60b49de695178d1f0d5c6b23",
-      "notifica_topics": [
-        "categorie_protette"
-      ]
-    },
-    {
-      "id": "gazzetta-via-concorsipubblici-comune-di-tricesimo-1-istruttore-amministrativo-contabile",
-      "nome": "Comune di Tricesimo, 1 istruttore amministrativo contabile",
+      "id": "gazzetta-via-concorsipubblici-comune-di-altavilla-vicentina-1-istruttore-contabile",
+      "nome": "Comune di Altavilla Vicentina, 1 istruttore contabile",
       "tipo": "concorso",
       "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-tricesimo-concorso-istruttore-amministrativo-contabile-udine-2027",
-      "data_pubblicazione": "2027-01-11",
-      "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "007a3de0f2b17ce08b993a5d99dea2bdcab76278",
-      "notifica_topics": [
-        "concorsi_pubblici"
-      ]
-    },
-    {
-      "id": "gazzetta-via-concorsipubblici-comunita-montana-alburni-concorso-per-2-istruttori-amministrativi-part-time-a-te",
-      "nome": "Comunità Montana Alburni, concorso per 2 istruttori amministrativi part-time a tempo indeterminato",
-      "tipo": "concorso",
-      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/comunita-montana-alburni-concorso-istruttore-amministrativo-salerno-2027",
+      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-altavilla-vicentina-concorso-istruttore-contabile-vicenza-2027",
       "data_pubblicazione": "2027-01-13",
       "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "742fb5a60362abcb16399e9af06744f85426eb51",
+      "hash_contenuto": "7b3673ffff0cf1879aef45d7275606cfecd71f43",
       "notifica_topics": [
         "concorsi_pubblici"
       ]
     },
     {
-      "id": "gazzetta-via-concorsipubblici-localita-brescia-occupazione-istruttore-amministrativo-contabile-posti-1",
-      "nome": "Località Brescia Occupazione istruttore amministrativo contabile Posti 1",
+      "id": "gazzetta-via-concorsipubblici-comune-di-carate-brianza-1-istruttore-amministrativo",
+      "nome": "Comune di Carate Brianza, 1 Istruttore Amministrativo",
       "tipo": "concorso",
       "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/brescia",
-      "data_pubblicazione": "",
+      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-carate-brianza-concorso-istruttore-amministrativo-monza-e-brianza-2027",
+      "data_pubblicazione": "2027-01-17",
       "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "657510db2edb87bb080e5fd506a2e18abba3830e",
+      "hash_contenuto": "7c3e86055711de5efd473a154a50de6a5a6eb9b1",
       "notifica_topics": [
         "concorsi_pubblici"
       ]
     },
     {
-      "id": "gazzetta-via-concorsipubblici-localita-firenze-occupazione-collaboratore-amministrativo-posti-1",
-      "nome": "Località Firenze Occupazione collaboratore amministrativo Posti 1",
+      "id": "gazzetta-via-concorsipubblici-comune-di-ghedi-1-istruttore-amministrativo-contabile",
+      "nome": "Comune di Ghedi, 1 istruttore amministrativo contabile",
       "tipo": "concorso",
       "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/firenze",
-      "data_pubblicazione": "",
+      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-ghedi-concorso-istruttore-amministrativo-contabile-brescia-2027",
+      "data_pubblicazione": "2027-01-13",
       "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "e4b0a26eadfec5e3e5cb8de08690f3b96f9e45da",
+      "hash_contenuto": "ad81a620c10fb13e46f013f4de9642d88fd18632",
       "notifica_topics": [
         "concorsi_pubblici"
       ]
     },
     {
-      "id": "gazzetta-via-concorsipubblici-localita-salerno-occupazione-istruttore-amministrativo-posti-2",
-      "nome": "Località Salerno Occupazione istruttore amministrativo Posti 2",
+      "id": "gazzetta-via-concorsipubblici-comune-di-grosio-1-istruttore-amministrativo-contabile",
+      "nome": "Comune di Grosio, 1 Istruttore amministrativo-contabile",
       "tipo": "concorso",
       "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/salerno",
-      "data_pubblicazione": "",
+      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-grosio-concorso-istruttore-amministrativo-contabile-sondrio-2026",
+      "data_pubblicazione": "2026-12-15",
       "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "572092beb5f0a32a80363a2dd98bf6a172962e03",
+      "hash_contenuto": "b74696ecca2dcd9cd520c235fe6e24d72b0bf2f1",
       "notifica_topics": [
         "concorsi_pubblici"
       ]
     },
     {
-      "id": "gazzetta-via-concorsipubblici-localita-trento-occupazione-collaboratore-amministrativo-posti-1",
-      "nome": "Località Trento Occupazione collaboratore amministrativo Posti 1",
+      "id": "gazzetta-via-concorsipubblici-comune-di-viadana-1-operatore-amministrativo-esperto",
+      "nome": "Comune di Viadana, 1 operatore amministrativo esperto",
       "tipo": "concorso",
       "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/trento",
-      "data_pubblicazione": "",
+      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-viadana-concorso-operatore-amministrativo-mantova-2027",
+      "data_pubblicazione": "2027-01-14",
       "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "0fb308b54468b1f7247622185f877193661c11fb",
+      "hash_contenuto": "59cc03bb60593732ef3d6b3158ae9ac711505386",
       "notifica_topics": [
         "concorsi_pubblici"
       ]
     },
     {
-      "id": "gazzetta-via-concorsipubblici-localita-udine-occupazione-istruttore-amministrativo-contabile-posti-1",
-      "nome": "Località Udine Occupazione istruttore amministrativo contabile Posti 1",
+      "id": "gazzetta-via-concorsipubblici-localita-catanzaro-occupazione-istruttore-amministrativo-contabile-posti-2",
+      "nome": "Località Catanzaro Occupazione istruttore amministrativo contabile Posti 2",
       "tipo": "concorso",
       "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/udine",
+      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/catanzaro",
       "data_pubblicazione": "",
       "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "9683f3dabd18cccc4a45f7de81d43512e73a3bb7",
+      "hash_contenuto": "488fcdef96d3f87a5c65f8e0525d73cbcf8d9cc8",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    },
+    {
+      "id": "gazzetta-via-concorsipubblici-localita-mantova-occupazione-operatore-amministrativo-posti-1",
+      "nome": "Località Mantova Occupazione operatore amministrativo Posti 1",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/mantova",
+      "data_pubblicazione": "",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "65cbfad636b1e1f4517ecf79501b880573120e7e",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    },
+    {
+      "id": "gazzetta-via-concorsipubblici-localita-sondrio-occupazione-istruttore-amministrativo-contabile-posti-1",
+      "nome": "Località Sondrio Occupazione istruttore amministrativo contabile Posti 1",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/sondrio",
+      "data_pubblicazione": "",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "0aade9b39b5d3c22772f987f1837f30e85f334d9",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    },
+    {
+      "id": "gazzetta-via-concorsipubblici-localita-torino-occupazione-collaboratore-amministrativo-posti-1",
+      "nome": "Località Torino Occupazione collaboratore amministrativo Posti 1",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/torino",
+      "data_pubblicazione": "",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "c8a1249f6323caae7d6584a4d35816513fcc69c5",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    },
+    {
+      "id": "gazzetta-via-concorsipubblici-localita-vicenza-occupazione-istruttore-contabile-posti-1",
+      "nome": "Località Vicenza Occupazione istruttore contabile Posti 1",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/vicenza",
+      "data_pubblicazione": "",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "a7b881bef5210d04ee5aefd8551c9edcb2767fd6",
       "notifica_topics": [
         "concorsi_pubblici"
       ]
@@ -387,6 +413,19 @@
       ]
     },
     {
+      "id": "gazzetta-via-concorsipubblici-comune-di-catanzaro-2-posti-di-istruttore-amministrativo-contabile",
+      "nome": "Comune di Catanzaro, 2 posti di istruttore amministrativo contabile",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-catanzaro-concorso-istruttore-amministrativo-contabile-catanzaro-2026",
+      "data_pubblicazione": "2026-12-15",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "4b1441a9c8146e4aef9d9f0b8063b8fd42f20531",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    },
+    {
       "id": "gazzetta-via-concorsipubblici-comune-di-gallarate-1-istruttore-amministrativo",
       "nome": "COMUNE DI GALLARATE , 1 ISTRUTTORE AMMINISTRATIVO",
       "tipo": "concorso",
@@ -434,19 +473,6 @@
       "data_pubblicazione": "",
       "fonte_scraper": "linkedin-orfani-guerra-messina",
       "hash_contenuto": "3eb0fbb483b3a65dc6436937fa770423c2ae1217",
-      "notifica_topics": [
-        "categorie_protette"
-      ]
-    },
-    {
-      "id": "linkedin-orfani-guerra-messina-concorso-pubblico-per-titoli-per-l-assunzione-di-42-atleti-nei-gruppi-sportivi-p",
-      "nome": "Concorso pubblico, per titoli, per l’assunzione di 42 atleti nei gruppi sportivi “Polizia di Stato–Fiamme Oro”, indetto in data 22 ottobre 2026. — Dipartimento della Funzione Pubblica",
-      "tipo": "categoria_protetta",
-      "ente": "LinkedIn — Orfani di guerra equiparati",
-      "link_ufficiale": "https://it.linkedin.com/jobs/view/concorso-pubblico-per-titoli-per-l%E2%80%99assunzione-di-42-atleti-nei-gruppi-sportivi-%E2%80%9Cpolizia-di-stato%E2%80%93fiamme-oro%E2%80%9D-indetto-in-data-22-ottobre-2026-at-dipartimento-della-funzione-pubblica-4482525764",
-      "data_pubblicazione": "",
-      "fonte_scraper": "linkedin-orfani-guerra-messina",
-      "hash_contenuto": "372e92581b65f525b4c89c336377dd2628efe732",
       "notifica_topics": [
         "categorie_protette"
       ]
