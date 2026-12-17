@@ -1,26 +1,12 @@
 {
-  "generated_at": "2026-12-16T23:51:09.320Z",
+  "generated_at": "2026-12-17T05:06:07.346Z",
   "source_run": "github-actions-scraper",
-  "catalog_hash": "482d0f55ed1a7210acedb667290545b155392ef9",
+  "catalog_hash": "93771e52d6bce3e7e1fdd42242f9948e40002b71",
   "counts": {
-    "nuovi": 1,
+    "nuovi": 0,
     "aggiornati": 31
   },
-  "nuovi": [
-    {
-      "id": "gazzetta-via-concorsipubblici-localita-sondrio-occupazione-collaboratore-amministrativo-posti-1",
-      "nome": "Località Sondrio Occupazione collaboratore amministrativo Posti 1",
-      "tipo": "concorso",
-      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/sondrio",
-      "data_pubblicazione": "",
-      "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "55d55cbfc1c008b6e9d1684076e4d1944534b579",
-      "notifica_topics": [
-        "concorsi_pubblici"
-      ]
-    }
-  ],
+  "nuovi": [],
   "aggiornati": [
     {
       "id": "linkedin-orfani-guerra-messina-addett-vendite-cx-team-member-foot-locker",
