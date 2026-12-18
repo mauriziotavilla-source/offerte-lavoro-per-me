@@ -4,7 +4,7 @@
   "regione_focus": "sicilia",
   "nota": "Esempi di partenza tarati sul profilo. Gli annunci reali e le scadenze cambiano spesso: verifica sempre il link ufficiale prima di candidarti.",
   "catalog_hash": "896611d7cb9ce4d701902c18eccfb0b2780c989f",
-  "generated_at": "2026-12-18T04:33:28.067Z",
+  "generated_at": "2026-12-18T12:13:09.399Z",
   "generated_by": "scripts/scraper/run.js",
   "offerte": [
     {
@@ -18866,7 +18866,7 @@
       "hash_contenuto": "4dcbf4fbe9fd10f80002042f4c93ef888b8a5214"
     }
   ],
-  "changed": true,
+  "changed": false,
   "source_errors": [
     {
       "source": "linkedin-lavoro-messina",
