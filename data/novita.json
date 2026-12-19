@@ -1,12 +1,104 @@
 {
-  "generated_at": "2026-12-19T11:40:00.532Z",
+  "generated_at": "2026-12-19T16:42:39.469Z",
   "source_run": "github-actions-scraper",
-  "catalog_hash": "8a31cd89971ba1c9ffde7e9f461712a79cadf0b0",
+  "catalog_hash": "82cde936d13761955c6233138ab411beafbb1056",
   "counts": {
-    "nuovi": 0,
-    "aggiornati": 31
+    "nuovi": 7,
+    "aggiornati": 35
   },
-  "nuovi": [],
+  "nuovi": [
+    {
+      "id": "linkedin-orfani-guerra-sicilia-addetto-a-punto-vendita-pt-20-30-ore-palermo-gens-aurea-s-p-a",
+      "nome": "Addetto/a punto vendita PT 20/30 ore - Palermo — GENS AUREA S.p.A.",
+      "tipo": "categoria_protetta",
+      "ente": "LinkedIn — Orfani di guerra equiparati",
+      "link_ufficiale": "https://it.linkedin.com/jobs/view/addetto-a-punto-vendita-pt-20-30-ore-palermo-at-gens-aurea-s-p-a-4500451051",
+      "data_pubblicazione": "",
+      "fonte_scraper": "linkedin-orfani-guerra-sicilia",
+      "hash_contenuto": "5c2da9b2f5ae8de965a13ac15c136bec5380c6b7",
+      "notifica_topics": [
+        "categorie_protette"
+      ]
+    },
+    {
+      "id": "linkedin-orfani-guerra-sicilia-agente-di-vendita-venditore-azienda-agricola-fondo-rocca-soc-coop",
+      "nome": "Agente di vendita/Venditore — Azienda Agricola Fondo Rocca soc. coop.",
+      "tipo": "categoria_protetta",
+      "ente": "LinkedIn — Orfani di guerra equiparati",
+      "link_ufficiale": "https://it.linkedin.com/jobs/view/agente-di-vendita-venditore-4497140196",
+      "data_pubblicazione": "",
+      "fonte_scraper": "linkedin-orfani-guerra-sicilia",
+      "hash_contenuto": "07019e8337b7b32e52759bfc509c13f13d0e48ee",
+      "notifica_topics": [
+        "categorie_protette"
+      ]
+    },
+    {
+      "id": "linkedin-orfani-guerra-sicilia-avvio-della-procedura-di-interpello-dell-elenco-idonei-asmel-per-la-copertura-di",
+      "nome": "Avvio della procedura di interpello dell’Elenco Idonei ASMEL per la copertura di n.01 posto di Istruttore professionalità tecnica ex profilo di Istruttore Tecnico Geometra Cat C1 — Dipartimento della Funzione Pubblica",
+      "tipo": "categoria_protetta",
+      "ente": "LinkedIn — Orfani di guerra equiparati",
+      "link_ufficiale": "https://it.linkedin.com/jobs/view/avvio-della-procedura-di-interpello-dell%E2%80%99elenco-idonei-asmel-per-la-copertura-di-n-01-posto-di-istruttore-professionalit%C3%A0-tecnica-ex-profilo-di-istruttore-tecnico-geometra-cat-c1-at-dipartimento-della-funzione-pubblica-4500337863",
+      "data_pubblicazione": "",
+      "fonte_scraper": "linkedin-orfani-guerra-sicilia",
+      "hash_contenuto": "77a4bcd1f1169c7ca7de9dc951748e1048d2db8c",
+      "notifica_topics": [
+        "categorie_protette"
+      ]
+    },
+    {
+      "id": "linkedin-orfani-guerra-sicilia-eventi-natalizi-catania-inizio-immediato-part-full-time-loa-marketing",
+      "nome": "Eventi Natalizi Catania - Inizio Immediato Part/Full Time — LOA MARKETING",
+      "tipo": "categoria_protetta",
+      "ente": "LinkedIn — Orfani di guerra equiparati",
+      "link_ufficiale": "https://it.linkedin.com/jobs/view/eventi-natalizi-catania-inizio-immediato-part-full-time-at-loa-marketing-4502202941",
+      "data_pubblicazione": "",
+      "fonte_scraper": "linkedin-orfani-guerra-sicilia",
+      "hash_contenuto": "38b81b44412b0fefa49b981aa7a804ad5b1f65a2",
+      "notifica_topics": [
+        "categorie_protette"
+      ]
+    },
+    {
+      "id": "linkedin-orfani-guerra-sicilia-guardia-di-finanza-concorso-per-titoli-ed-esami-per-il-reclutamento-di-n-1-640-a",
+      "nome": "Guardia di Finanza. Concorso, per titoli ed esami, per il reclutamento di n. 1.640 allievi finanzieri – anno 2026. — Dipartimento della Funzione Pubblica",
+      "tipo": "categoria_protetta",
+      "ente": "LinkedIn — Orfani di guerra equiparati",
+      "link_ufficiale": "https://it.linkedin.com/jobs/view/guardia-di-finanza-concorso-per-titoli-ed-esami-per-il-reclutamento-di-n-1-640-allievi-finanzieri-%E2%80%93-anno-2026-at-dipartimento-della-funzione-pubblica-4495491970",
+      "data_pubblicazione": "",
+      "fonte_scraper": "linkedin-orfani-guerra-sicilia",
+      "hash_contenuto": "05239c458144fbbd7840bfb16e6e29c7040bf5d4",
+      "notifica_topics": [
+        "categorie_protette"
+      ]
+    },
+    {
+      "id": "linkedin-orfani-guerra-sicilia-stage-ricevimento-capofaro-resort-relais-chateaux",
+      "nome": "stage ricevimento — Capofaro Resort Relais & Chateaux",
+      "tipo": "categoria_protetta",
+      "ente": "LinkedIn — Orfani di guerra equiparati",
+      "link_ufficiale": "https://it.linkedin.com/jobs/view/stage-ricevimento-at-capofaro-resort-relais-chateaux-4489979555",
+      "data_pubblicazione": "",
+      "fonte_scraper": "linkedin-orfani-guerra-sicilia",
+      "hash_contenuto": "0a63875f594beb07136596978f6688ced6120ff6",
+      "notifica_topics": [
+        "categorie_protette"
+      ]
+    },
+    {
+      "id": "linkedin-orfani-guerra-sicilia-vice-store-manager-action",
+      "nome": "Vice Store Manager — Action",
+      "tipo": "categoria_protetta",
+      "ente": "LinkedIn — Orfani di guerra equiparati",
+      "link_ufficiale": "https://it.linkedin.com/jobs/view/vice-store-manager-at-action-4501253195",
+      "data_pubblicazione": "",
+      "fonte_scraper": "linkedin-orfani-guerra-sicilia",
+      "hash_contenuto": "76e3a33af03f0fcc5d0f32d451048c2c8e4d210f",
+      "notifica_topics": [
+        "categorie_protette"
+      ]
+    }
+  ],
   "aggiornati": [
     {
       "id": "linkedin-orfani-guerra-messina-addett-vendite-cx-team-member-foot-locker",
@@ -32,6 +124,19 @@
       "hash_contenuto": "d768736d17b12397d3ded66036a0e87d8803ba77",
       "notifica_topics": [
         "offerte_lavoro"
+      ]
+    },
+    {
+      "id": "linkedin-orfani-guerra-sicilia-agente-di-commercio-messina-reca-italia-srl",
+      "nome": "Agente di commercio - Messina — RECA Italia Srl",
+      "tipo": "categoria_protetta",
+      "ente": "LinkedIn — Orfani di guerra equiparati",
+      "link_ufficiale": "https://it.linkedin.com/jobs/view/agente-di-commercio-messina-at-reca-italia-srl-4498242024",
+      "data_pubblicazione": "",
+      "fonte_scraper": "linkedin-orfani-guerra-sicilia",
+      "hash_contenuto": "aa0a47b2742d201c184e4c2ed378d4156e8da5b4",
+      "notifica_topics": [
+        "categorie_protette"
       ]
     },
     {
@@ -321,6 +426,19 @@
       ]
     },
     {
+      "id": "linkedin-orfani-guerra-sicilia-concorso-per-titoli-ed-esami-per-il-reclutamento-a-tempo-pieno-ed-indeterminato-",
+      "nome": "CONCORSO PER TITOLI ED ESAMI PER IL RECLUTAMENTO A TEMPO PIENO ED INDETERMINATO DI UN DOCENTE AFAM020 “CANTO” — Dipartimento della Funzione Pubblica",
+      "tipo": "categoria_protetta",
+      "ente": "LinkedIn — Orfani di guerra equiparati",
+      "link_ufficiale": "https://it.linkedin.com/jobs/view/concorso-per-titoli-ed-esami-per-il-reclutamento-a-tempo-pieno-ed-indeterminato-di-un-docente-afam020-%E2%80%9Ccanto%E2%80%9D-at-dipartimento-della-funzione-pubblica-4491971108",
+      "data_pubblicazione": "",
+      "fonte_scraper": "linkedin-orfani-guerra-sicilia",
+      "hash_contenuto": "30d948b76d289bfb71f52126a9a7701bd426873a",
+      "notifica_topics": [
+        "categorie_protette"
+      ]
+    },
+    {
       "id": "linkedin-orfani-guerra-messina-concorso-pubblico-per-titoli-per-l-assunzione-di-42-atleti-nei-gruppi-sportivi-p",
       "nome": "Concorso pubblico, per titoli, per l’assunzione di 42 atleti nei gruppi sportivi “Polizia di Stato–Fiamme Oro”, indetto in data 22 ottobre 2026. — Dipartimento della Funzione Pubblica",
       "tipo": "categoria_protetta",
@@ -386,6 +504,32 @@
       ]
     },
     {
+      "id": "linkedin-orfani-guerra-sicilia-primo-lavoro-e-formazione-direct-marketing-part-full-time-catania-loa-marketing",
+      "nome": "Primo lavoro e Formazione Direct Marketing - Part/Full Time Catania — LOA MARKETING",
+      "tipo": "categoria_protetta",
+      "ente": "LinkedIn — Orfani di guerra equiparati",
+      "link_ufficiale": "https://it.linkedin.com/jobs/view/primo-lavoro-e-formazione-direct-marketing-part-full-time-catania-at-loa-marketing-4501076414",
+      "data_pubblicazione": "",
+      "fonte_scraper": "linkedin-orfani-guerra-sicilia",
+      "hash_contenuto": "43cd54c2ddab7b746b1aa90cefbf56e3d5b13618",
+      "notifica_topics": [
+        "categorie_protette"
+      ]
+    },
+    {
+      "id": "linkedin-orfani-guerra-sicilia-programma-campus-ottici-abilitati-prima-esperienza-marsala-tp-grandvision-italy",
+      "nome": "PROGRAMMA CAMPUS - ottici abilitati prima esperienza Marsala (TP) — GrandVision Italy",
+      "tipo": "categoria_protetta",
+      "ente": "LinkedIn — Orfani di guerra equiparati",
+      "link_ufficiale": "https://it.linkedin.com/jobs/view/programma-campus-ottici-abilitati-prima-esperienza-marsala-tp-at-grandvision-italy-4500980396",
+      "data_pubblicazione": "",
+      "fonte_scraper": "linkedin-orfani-guerra-sicilia",
+      "hash_contenuto": "84ab6eba3099493be3dbf4cc8ecea414f53dcd81",
+      "notifica_topics": [
+        "categorie_protette"
+      ]
+    },
+    {
       "id": "linkedin-orfani-guerra-messina-store-manager-tommy-hilfiger-reggio-calabria-gifrab-italia-s-p-a",
       "nome": "STORE MANAGER - TOMMY HILFIGER REGGIO CALABRIA — Gifrab Italia S.p.A.",
       "tipo": "categoria_protetta",
@@ -419,10 +563,6 @@
     },
     {
       "source": "linkedin-orfani-guerra-messina",
-      "message": "HTTP 429"
-    },
-    {
-      "source": "linkedin-orfani-guerra-sicilia",
       "message": "HTTP 429"
     }
   ]
