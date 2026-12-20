@@ -1,12 +1,39 @@
 {
-  "generated_at": "2026-12-20T17:00:05.520Z",
+  "generated_at": "2026-12-20T21:15:48.445Z",
   "source_run": "github-actions-scraper",
-  "catalog_hash": "c97b25e89d5e9ade6e879c9882f0fbef18c15bfa",
+  "catalog_hash": "40d974ce3331c76b4a19d868359ca8043c82767d",
   "counts": {
-    "nuovi": 0,
+    "nuovi": 2,
     "aggiornati": 35
   },
-  "nuovi": [],
+  "nuovi": [
+    {
+      "id": "linkedin-orfani-guerra-sicilia-barman-barlady-monaci-delle-terre-nere-stagione-2027-relais-chateaux",
+      "nome": "Barman/Barlady - Monaci delle Terre Nere - Stagione 2027 — Relais & Châteaux",
+      "tipo": "categoria_protetta",
+      "ente": "LinkedIn — Orfani di guerra equiparati",
+      "link_ufficiale": "https://it.linkedin.com/jobs/view/barman-barlady-monaci-delle-terre-nere-stagione-2027-at-relais-ch%C3%A2teaux-4481467323",
+      "data_pubblicazione": "",
+      "fonte_scraper": "linkedin-orfani-guerra-sicilia",
+      "hash_contenuto": "d7e59125d66f4df38fb3ba31bbe8228787538c86",
+      "notifica_topics": [
+        "categorie_protette"
+      ]
+    },
+    {
+      "id": "linkedin-orfani-guerra-sicilia-responsabile-di-negozio-lavoropiu-spa",
+      "nome": "Responsabile di negozio — Lavoropiù SpA",
+      "tipo": "categoria_protetta",
+      "ente": "LinkedIn — Orfani di guerra equiparati",
+      "link_ufficiale": "https://it.linkedin.com/jobs/view/responsabile-di-negozio-at-lavoropi%C3%B9-spa-4503998755",
+      "data_pubblicazione": "",
+      "fonte_scraper": "linkedin-orfani-guerra-sicilia",
+      "hash_contenuto": "55d82c62167afc2b2393e2859884b97bfcaf0b8c",
+      "notifica_topics": [
+        "categorie_protette"
+      ]
+    }
+  ],
   "aggiornati": [
     {
       "id": "linkedin-orfani-guerra-messina-addett-vendite-cx-team-member-foot-locker",
@@ -470,12 +497,16 @@
       "message": "HTTP 429"
     },
     {
+      "source": "regione-sicilia-concorsi",
+      "message": "fetch failed"
+    },
+    {
       "source": "linkedin-orfani-guerra-messina",
       "message": "HTTP 429"
     },
     {
-      "source": "linkedin-orfani-guerra-sicilia",
-      "message": "HTTP 429"
+      "source": "regione-sicilia-l68-enti-pubblici-messina",
+      "message": "fetch failed"
     }
   ]
 }
