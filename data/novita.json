@@ -1,39 +1,12 @@
 {
-  "generated_at": "2026-12-20T21:15:48.445Z",
+  "generated_at": "2026-12-21T04:41:23.192Z",
   "source_run": "github-actions-scraper",
-  "catalog_hash": "40d974ce3331c76b4a19d868359ca8043c82767d",
+  "catalog_hash": "3671a97e484d0b54a301886614767f2bad698bdb",
   "counts": {
-    "nuovi": 2,
-    "aggiornati": 35
+    "nuovi": 0,
+    "aggiornati": 34
   },
-  "nuovi": [
-    {
-      "id": "linkedin-orfani-guerra-sicilia-barman-barlady-monaci-delle-terre-nere-stagione-2027-relais-chateaux",
-      "nome": "Barman/Barlady - Monaci delle Terre Nere - Stagione 2027 — Relais & Châteaux",
-      "tipo": "categoria_protetta",
-      "ente": "LinkedIn — Orfani di guerra equiparati",
-      "link_ufficiale": "https://it.linkedin.com/jobs/view/barman-barlady-monaci-delle-terre-nere-stagione-2027-at-relais-ch%C3%A2teaux-4481467323",
-      "data_pubblicazione": "",
-      "fonte_scraper": "linkedin-orfani-guerra-sicilia",
-      "hash_contenuto": "d7e59125d66f4df38fb3ba31bbe8228787538c86",
-      "notifica_topics": [
-        "categorie_protette"
-      ]
-    },
-    {
-      "id": "linkedin-orfani-guerra-sicilia-responsabile-di-negozio-lavoropiu-spa",
-      "nome": "Responsabile di negozio — Lavoropiù SpA",
-      "tipo": "categoria_protetta",
-      "ente": "LinkedIn — Orfani di guerra equiparati",
-      "link_ufficiale": "https://it.linkedin.com/jobs/view/responsabile-di-negozio-at-lavoropi%C3%B9-spa-4503998755",
-      "data_pubblicazione": "",
-      "fonte_scraper": "linkedin-orfani-guerra-sicilia",
-      "hash_contenuto": "55d82c62167afc2b2393e2859884b97bfcaf0b8c",
-      "notifica_topics": [
-        "categorie_protette"
-      ]
-    }
-  ],
+  "nuovi": [],
   "aggiornati": [
     {
       "id": "linkedin-orfani-guerra-messina-addett-vendite-cx-team-member-foot-locker",
@@ -70,19 +43,6 @@
       "data_pubblicazione": "",
       "fonte_scraper": "linkedin-orfani-guerra-sicilia",
       "hash_contenuto": "84dd57bf949cf848978375ced291a1152c21e4c0",
-      "notifica_topics": [
-        "categorie_protette"
-      ]
-    },
-    {
-      "id": "linkedin-orfani-guerra-sicilia-agente-di-commercio-monomandatario-food-golmar",
-      "nome": "Agente di Commercio Monomandatario | Food — Golmar",
-      "tipo": "categoria_protetta",
-      "ente": "LinkedIn — Orfani di guerra equiparati",
-      "link_ufficiale": "https://it.linkedin.com/jobs/view/agente-di-commercio-monomandatario-food-at-golmar-4482779250",
-      "data_pubblicazione": "",
-      "fonte_scraper": "linkedin-orfani-guerra-sicilia",
-      "hash_contenuto": "578f8e43054eb24393a3d545b987ccbfad1baeb4",
       "notifica_topics": [
         "categorie_protette"
       ]
@@ -497,16 +457,12 @@
       "message": "HTTP 429"
     },
     {
-      "source": "regione-sicilia-concorsi",
-      "message": "fetch failed"
-    },
-    {
       "source": "linkedin-orfani-guerra-messina",
       "message": "HTTP 429"
     },
     {
-      "source": "regione-sicilia-l68-enti-pubblici-messina",
-      "message": "fetch failed"
+      "source": "linkedin-orfani-guerra-sicilia",
+      "message": "HTTP 429"
     }
   ]
 }
