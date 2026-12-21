@@ -1,12 +1,39 @@
 {
-  "generated_at": "2026-12-21T04:41:23.192Z",
+  "generated_at": "2026-12-21T14:35:23.216Z",
   "source_run": "github-actions-scraper",
-  "catalog_hash": "3671a97e484d0b54a301886614767f2bad698bdb",
+  "catalog_hash": "c75fd1948defd5adf9fb0c4605ac04b499c85486",
   "counts": {
-    "nuovi": 0,
+    "nuovi": 2,
     "aggiornati": 34
   },
-  "nuovi": [],
+  "nuovi": [
+    {
+      "id": "gazzetta-via-concorsipubblici-localita-macerata-occupazione-istruttore-amministrativo-posti-2",
+      "nome": "Località Macerata Occupazione istruttore amministrativo Posti 2",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/macerata",
+      "data_pubblicazione": "",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "d3fd9730dd3d696fbe4d37d8444b1b03260b14b8",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    },
+    {
+      "id": "gazzetta-via-concorsipubblici-unione-montana-potenza-esino-musone-2-istruttori-amministrativi",
+      "nome": "Unione Montana Potenza Esino Musone, 2 Istruttori amministrativi",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/unione-montana-potenza-esino-musone-avviso-istruttore-amministrativo-macerata-2027",
+      "data_pubblicazione": "2027-01-17",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "72db71aff50780052bb1098dfafd45d9a0135d36",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    }
+  ],
   "aggiornati": [
     {
       "id": "linkedin-orfani-guerra-messina-addett-vendite-cx-team-member-foot-locker",
