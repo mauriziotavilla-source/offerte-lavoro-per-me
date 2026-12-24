@@ -1,12 +1,117 @@
 {
-  "generated_at": "2026-12-24T13:29:07.967Z",
+  "generated_at": "2026-12-24T22:35:32.442Z",
   "source_run": "github-actions-scraper",
-  "catalog_hash": "83bc668c7f4cba36faaedaab0903f0bc2ac94d49",
+  "catalog_hash": "200f87ec89fa3d8d486c183acc979fe5d3edc073",
   "counts": {
-    "nuovi": 0,
-    "aggiornati": 35
+    "nuovi": 8,
+    "aggiornati": 40
   },
-  "nuovi": [],
+  "nuovi": [
+    {
+      "id": "linkedin-orfani-guerra-messina-avviso-di-interpello-interno-per-manifestazione-di-interesse-ricontrattualizzaz-",
+      "nome": "AVVISO DI INTERPELLO INTERNO per manifestazione di interesse ricontrattualizzaz n90 rapp di lavoro tempo parz incremento permanente a 28 orario settle di lavoro tutte le Aree professionali dell’Ente — Dipartimento della Funzione Pubblica",
+      "tipo": "categoria_protetta",
+      "ente": "LinkedIn — Orfani di guerra equiparati",
+      "link_ufficiale": "https://it.linkedin.com/jobs/view/avviso-di-interpello-interno-per-manifestazione-di-interesse-ricontrattualizzaz-n90-rapp-di-lavoro-tempo-parz-incremento-permanente-a-28-orario-settle-di-lavoro-tutte-le-aree-professionali-dell%E2%80%99ente-at-dipartimento-della-funzione-pubblica-4501676424",
+      "data_pubblicazione": "",
+      "fonte_scraper": "linkedin-orfani-guerra-messina",
+      "hash_contenuto": "09596599507a77b6f1ac0c49bbb4ce6ebcb46a64",
+      "notifica_topics": [
+        "categorie_protette"
+      ]
+    },
+    {
+      "id": "linkedin-orfani-guerra-messina-avviso-di-selezione-interna-mediante-valutazione-comparativa-dei-per-la-progress",
+      "nome": "AVVISO DI SELEZIONE INTERNA MEDIANTE VALUTAZIONE COMPARATIVA DEI PER LA PROGRESSIONE VERTICALE RISERVATO AI DIPENDENTI DEL COMUNE DI CAPO D’ORLANDO N. 2 POSTI A T P E IND OPERATORE ESPERTO-ESECUTORE. — Dipartimento della Funzione Pubblica",
+      "tipo": "categoria_protetta",
+      "ente": "LinkedIn — Orfani di guerra equiparati",
+      "link_ufficiale": "https://it.linkedin.com/jobs/view/avviso-di-selezione-interna-mediante-valutazione-comparativa-dei-per-la-progressione-verticale-riservato-ai-dipendenti-del-comune-di-capo-d%E2%80%99orlando-n-2-posti-a-t-p-e-ind-operatore-esperto-esecutore-at-dipartimento-della-funzione-pubblica-4501650159",
+      "data_pubblicazione": "",
+      "fonte_scraper": "linkedin-orfani-guerra-messina",
+      "hash_contenuto": "6873976194a69301b8f432bdf2f01693473c9082",
+      "notifica_topics": [
+        "categorie_protette"
+      ]
+    },
+    {
+      "id": "linkedin-orfani-guerra-messina-concorso-per-esami-per-la-copertura-di-n-1-posto-a-t-p-ed-indeterminato-istrutto",
+      "nome": "CONCORSO PER ESAMI PER LA COPERTURA DI N. 1 POSTO A T. P. ED INDETERMINATO ISTRUTTORE AMMINISTRATIVO CONTABILE E TRIBUTI AREA ISTRUTTORI CCNL COMPARTO FUNZIONI LOCALI 16.11.2022 E CCNL 2022-2024 — Dipartimento della Funzione Pubblica",
+      "tipo": "categoria_protetta",
+      "ente": "LinkedIn — Orfani di guerra equiparati",
+      "link_ufficiale": "https://it.linkedin.com/jobs/view/concorso-per-esami-per-la-copertura-di-n-1-posto-a-t-p-ed-indeterminato-istruttore-amministrativo-contabile-e-tributi-area-istruttori-ccnl-comparto-funzioni-locali-16-11-2022-e-ccnl-2022-2024-at-dipartimento-della-funzione-pubblica-4502004670",
+      "data_pubblicazione": "",
+      "fonte_scraper": "linkedin-orfani-guerra-messina",
+      "hash_contenuto": "41a0880313c44eb58e890a9dd26ce2543dbbd8b3",
+      "notifica_topics": [
+        "categorie_protette"
+      ]
+    },
+    {
+      "id": "linkedin-orfani-guerra-messina-consulente-finanziario-gioia-tauro-programma-mediolanum-next-banca-mediolanum",
+      "nome": "Consulente Finanziario - Gioia Tauro - Programma Mediolanum Next — Banca Mediolanum",
+      "tipo": "categoria_protetta",
+      "ente": "LinkedIn — Orfani di guerra equiparati",
+      "link_ufficiale": "https://it.linkedin.com/jobs/view/consulente-finanziario-gioia-tauro-programma-mediolanum-next-at-banca-mediolanum-4501292056",
+      "data_pubblicazione": "",
+      "fonte_scraper": "linkedin-orfani-guerra-messina",
+      "hash_contenuto": "dafea60f85558a4cfa4e7bdcc9a0c024452001fd",
+      "notifica_topics": [
+        "categorie_protette"
+      ]
+    },
+    {
+      "id": "linkedin-orfani-guerra-messina-consulente-recupero-crediti-stragiudiziale-reggio-calabria-fides-s-p-a",
+      "nome": "Consulente Recupero Crediti Stragiudiziale – Reggio Calabria — Fides S.p.A.",
+      "tipo": "categoria_protetta",
+      "ente": "LinkedIn — Orfani di guerra equiparati",
+      "link_ufficiale": "https://it.linkedin.com/jobs/view/consulente-recupero-crediti-stragiudiziale-%E2%80%93-reggio-calabria-at-fides-s-p-a-4496980038",
+      "data_pubblicazione": "",
+      "fonte_scraper": "linkedin-orfani-guerra-messina",
+      "hash_contenuto": "cf798ef98aca7890e0d4c0202c1ac96ef945f094",
+      "notifica_topics": [
+        "categorie_protette"
+      ]
+    },
+    {
+      "id": "linkedin-orfani-guerra-messina-procedura-di-mobilita-volontaria-tra-autorita-di-sistema-portuale-per-la-copertu",
+      "nome": "Procedura di mobilità volontaria tra Autorità di Sistema Portuale per la copertura di n. 1 posizione di Quadro A - Responsabile Area Legale, Appalti e Contratti — Dipartimento della Funzione Pubblica",
+      "tipo": "categoria_protetta",
+      "ente": "LinkedIn — Orfani di guerra equiparati",
+      "link_ufficiale": "https://it.linkedin.com/jobs/view/procedura-di-mobilit%C3%A0-volontaria-tra-autorit%C3%A0-di-sistema-portuale-per-la-copertura-di-n-1-posizione-di-quadro-a-responsabile-area-legale-appalti-e-contratti-at-dipartimento-della-funzione-pubblica-4502515254",
+      "data_pubblicazione": "",
+      "fonte_scraper": "linkedin-orfani-guerra-messina",
+      "hash_contenuto": "8e356a7b1076ad1bf38415017a756021910b0ad4",
+      "notifica_topics": [
+        "categorie_protette"
+      ]
+    },
+    {
+      "id": "linkedin-orfani-guerra-messina-sales-assistant-stage-reggio-calabria-original-marines-s-p-a",
+      "nome": "Sales Assistant Stage - Reggio Calabria — Original Marines S.p.A.",
+      "tipo": "categoria_protetta",
+      "ente": "LinkedIn — Orfani di guerra equiparati",
+      "link_ufficiale": "https://it.linkedin.com/jobs/view/sales-assistant-stage-reggio-calabria-at-original-marines-s-p-a-4502731582",
+      "data_pubblicazione": "",
+      "fonte_scraper": "linkedin-orfani-guerra-messina",
+      "hash_contenuto": "d8ef248c229170ab4d9d87f002bd0dd5d94687d8",
+      "notifica_topics": [
+        "categorie_protette"
+      ]
+    },
+    {
+      "id": "linkedin-orfani-guerra-messina-store-manager-fiorella-rubino-miroglio-group",
+      "nome": "Store Manager Fiorella Rubino — Miroglio Group",
+      "tipo": "categoria_protetta",
+      "ente": "LinkedIn — Orfani di guerra equiparati",
+      "link_ufficiale": "https://it.linkedin.com/jobs/view/store-manager-fiorella-rubino-at-miroglio-group-4500618393",
+      "data_pubblicazione": "",
+      "fonte_scraper": "linkedin-orfani-guerra-messina",
+      "hash_contenuto": "2fa8ce07f665b5c2d5295a63a6c9e88a2e8850e4",
+      "notifica_topics": [
+        "categorie_protette"
+      ]
+    }
+  ],
   "aggiornati": [
     {
       "id": "linkedin-orfani-guerra-messina-addett-vendite-cx-team-member-foot-locker",
@@ -35,6 +140,19 @@
       ]
     },
     {
+      "id": "linkedin-orfani-guerra-messina-addetto-a-promozione-brand-e-eventi-full-time-reggio-di-calabria-vimik-marketing",
+      "nome": "Addetto/a Promozione Brand e Eventi – Full Time – REGGIO DI CALABRIA — Vimik Marketing srls",
+      "tipo": "categoria_protetta",
+      "ente": "LinkedIn — Orfani di guerra equiparati",
+      "link_ufficiale": "https://it.linkedin.com/jobs/view/addetto-a-promozione-brand-e-eventi-%E2%80%93-full-time-%E2%80%93-reggio-di-calabria-at-vimik-marketing-srls-4501769753",
+      "data_pubblicazione": "",
+      "fonte_scraper": "linkedin-orfani-guerra-messina",
+      "hash_contenuto": "ddc27bf8b548dff5a5f27ae3d28c390965b05186",
+      "notifica_topics": [
+        "categorie_protette"
+      ]
+    },
+    {
       "id": "linkedin-orfani-guerra-sicilia-addetto-a-punto-vendita-pt-20-ore-ragusa-gens-aurea-s-p-a",
       "nome": "Addetto/a punto vendita PT 20 ore - Ragusa — GENS AUREA S.p.A.",
       "tipo": "categoria_protetta",
@@ -56,6 +174,19 @@
       "data_pubblicazione": "",
       "fonte_scraper": "linkedin-orfani-guerra-sicilia",
       "hash_contenuto": "84dd57bf949cf848978375ced291a1152c21e4c0",
+      "notifica_topics": [
+        "categorie_protette"
+      ]
+    },
+    {
+      "id": "linkedin-orfani-guerra-messina-allieva-o-capo-settore-italia-bricocenter-italia",
+      "nome": "Allieva/o Capo Settore - Italia — Bricocenter Italia",
+      "tipo": "categoria_protetta",
+      "ente": "LinkedIn — Orfani di guerra equiparati",
+      "link_ufficiale": "https://it.linkedin.com/jobs/view/allieva-o-capo-settore-italia-at-bricocenter-italia-4504481159",
+      "data_pubblicazione": "",
+      "fonte_scraper": "linkedin-orfani-guerra-messina",
+      "hash_contenuto": "bf3cdbc0f627b220a7865163e013b62c22c29006",
       "notifica_topics": [
         "categorie_protette"
       ]
@@ -230,6 +361,32 @@
       ]
     },
     {
+      "id": "linkedin-orfani-guerra-messina-barbieri-per-i-paesi-nordici-eutalents",
+      "nome": "Barbieri per i paesi nordici — EUTALENTS",
+      "tipo": "categoria_protetta",
+      "ente": "LinkedIn — Orfani di guerra equiparati",
+      "link_ufficiale": "https://it.linkedin.com/jobs/view/barbieri-per-i-paesi-nordici-at-eutalents-4500951346",
+      "data_pubblicazione": "",
+      "fonte_scraper": "linkedin-orfani-guerra-messina",
+      "hash_contenuto": "6b1ae770ed79744530a9e539b76786987d030071",
+      "notifica_topics": [
+        "categorie_protette"
+      ]
+    },
+    {
+      "id": "linkedin-orfani-guerra-messina-barbieri-per-i-paesi-nordici-eutalents",
+      "nome": "Barbieri per i paesi nordici — EUTALENTS",
+      "tipo": "categoria_protetta",
+      "ente": "LinkedIn — Orfani di guerra equiparati",
+      "link_ufficiale": "https://it.linkedin.com/jobs/view/barbieri-per-i-paesi-nordici-at-eutalents-4500948372",
+      "data_pubblicazione": "",
+      "fonte_scraper": "linkedin-orfani-guerra-messina",
+      "hash_contenuto": "944c3dcfa2314cd74817c45a8980076b33e66cc2",
+      "notifica_topics": [
+        "categorie_protette"
+      ]
+    },
+    {
       "id": "linkedin-orfani-guerra-sicilia-chef-de-partie-michelin-starred-restaurant-season-2027-grand-hotel-timeo-belmond",
       "nome": "Chef de Partie, Michelin starred Restaurant | season 2027 | Grand Hotel Timeo — Belmond",
       "tipo": "categoria_protetta",
@@ -277,6 +434,19 @@
       "data_pubblicazione": "",
       "fonte_scraper": "linkedin-orfani-guerra-messina",
       "hash_contenuto": "273eebf08afc8dba42f613e07ff0b246631c3b72",
+      "notifica_topics": [
+        "categorie_protette"
+      ]
+    },
+    {
+      "id": "linkedin-orfani-guerra-messina-commesso-commessa-in-stage-reggio-di-calabria-clayton-italia",
+      "nome": "Commesso/Commessa in Stage Reggio di Calabria — Clayton Italia",
+      "tipo": "categoria_protetta",
+      "ente": "LinkedIn — Orfani di guerra equiparati",
+      "link_ufficiale": "https://it.linkedin.com/jobs/view/commesso-commessa-in-stage-reggio-di-calabria-at-clayton-italia-4498366436",
+      "data_pubblicazione": "",
+      "fonte_scraper": "linkedin-orfani-guerra-messina",
+      "hash_contenuto": "72870efaf7015f5199e5059ffc978d2909f0b7d3",
       "notifica_topics": [
         "categorie_protette"
       ]
@@ -467,10 +637,6 @@
   "errori_fonti": [
     {
       "source": "linkedin-lavoro-messina",
-      "message": "HTTP 429"
-    },
-    {
-      "source": "linkedin-orfani-guerra-messina",
       "message": "HTTP 429"
     },
     {
