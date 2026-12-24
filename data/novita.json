@@ -1,75 +1,101 @@
 {
-  "generated_at": "2026-12-23T22:40:46.509Z",
+  "generated_at": "2026-12-24T05:24:23.968Z",
   "source_run": "github-actions-scraper",
-  "catalog_hash": "f8feb5997d8114dba30fe840870300959142ce42",
+  "catalog_hash": "83bc668c7f4cba36faaedaab0903f0bc2ac94d49",
   "counts": {
-    "nuovi": 5,
-    "aggiornati": 32
+    "nuovi": 7,
+    "aggiornati": 36
   },
   "nuovi": [
     {
-      "id": "gazzetta-via-concorsipubblici-citta-metropolitana-di-roma-capitale-2-posti-di-istruttore-contabile",
-      "nome": "Città Metropolitana di Roma Capitale, 2 posti di istruttore contabile",
-      "tipo": "concorso",
-      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/roma-capitale-concorso-istruttore-contabile-roma-2027",
-      "data_pubblicazione": "2027-01-20",
-      "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "39d62841d6e2cf41740ba4f61a202949819431ae",
-      "notifica_topics": [
-        "concorsi_pubblici"
-      ]
-    },
-    {
-      "id": "concorsipubblici-sicilia-comune-di-tremestieri-etneo-1-istruttore-direttivo-amministrativo-contabile",
-      "nome": "Comune di Tremestieri Etneo, 1 istruttore direttivo amministrativo contabile",
-      "tipo": "concorso",
-      "ente": "ConcorsiPubblici.com - Sicilia",
-      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-tremestieri-etneo-concorso-istruttore-direttivo-amministrativo-contabile-catania-2027",
-      "data_pubblicazione": "2027-01-11",
-      "fonte_scraper": "concorsipubblici-sicilia",
-      "hash_contenuto": "4bf2b9e190f9cb147eb38f00f5c16dab2c1b4e86",
-      "notifica_topics": [
-        "concorsi_pubblici"
-      ]
-    },
-    {
-      "id": "concorsipubblici-sicilia-istruttore-direttivo-amministrativo-contabile",
-      "nome": "istruttore direttivo amministrativo contabile",
-      "tipo": "concorso",
-      "ente": "ConcorsiPubblici.com - Sicilia",
-      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/occupazione/pro/istruttore-direttivo-amministrativo-contabile-339",
+      "id": "linkedin-orfani-guerra-sicilia-agente-plurimandatario-settore-healthcare-sicilia-centro-sud-e-sud-est-uriach-it",
+      "nome": "Agente plurimandatario | Settore healthcare - Sicilia centro-sud e sud-est — Uriach Italy",
+      "tipo": "categoria_protetta",
+      "ente": "LinkedIn — Orfani di guerra equiparati",
+      "link_ufficiale": "https://it.linkedin.com/jobs/view/agente-plurimandatario-settore-healthcare-sicilia-centro-sud-e-sud-est-at-uriach-italy-4504454929",
       "data_pubblicazione": "",
-      "fonte_scraper": "concorsipubblici-sicilia",
-      "hash_contenuto": "d6e828940b4267af9460001755e03e23e437d722",
+      "fonte_scraper": "linkedin-orfani-guerra-sicilia",
+      "hash_contenuto": "0ab34d0c6ffbc4b9bf9eb6f8c0190a856e9dfabb",
       "notifica_topics": [
-        "concorsi_pubblici"
+        "categorie_protette"
       ]
     },
     {
-      "id": "gazzetta-via-concorsipubblici-localita-roma-occupazione-istruttore-contabile-posti-2",
-      "nome": "Località Roma Occupazione istruttore contabile Posti 2",
+      "id": "linkedin-orfani-guerra-sicilia-client-advisor-taormina-grafton-recruitment",
+      "nome": "Client Advisor Taormina — Grafton Recruitment",
+      "tipo": "categoria_protetta",
+      "ente": "LinkedIn — Orfani di guerra equiparati",
+      "link_ufficiale": "https://it.linkedin.com/jobs/view/client-advisor-taormina-at-grafton-recruitment-4503113205",
+      "data_pubblicazione": "",
+      "fonte_scraper": "linkedin-orfani-guerra-sicilia",
+      "hash_contenuto": "cc22c3b009c01c799fdd4c3efd9d46a4ba78af85",
+      "notifica_topics": [
+        "categorie_protette"
+      ]
+    },
+    {
+      "id": "linkedin-orfani-guerra-sicilia-indizione-avviso-pubblico-per-il-superamento-del-precariato-del-personale-dirige",
+      "nome": "Indizione avviso pubblico per il superamento del precariato del personale dirigenziale e non, diverse aree — Dipartimento della Funzione Pubblica",
+      "tipo": "categoria_protetta",
+      "ente": "LinkedIn — Orfani di guerra equiparati",
+      "link_ufficiale": "https://it.linkedin.com/jobs/view/indizione-avviso-pubblico-per-il-superamento-del-precariato-del-personale-dirigenziale-e-non-diverse-aree-at-dipartimento-della-funzione-pubblica-4503176668",
+      "data_pubblicazione": "",
+      "fonte_scraper": "linkedin-orfani-guerra-sicilia",
+      "hash_contenuto": "ff8d1266a941a18fa5ef3b0b7e0836c77eb1e621",
+      "notifica_topics": [
+        "categorie_protette"
+      ]
+    },
+    {
+      "id": "gazzetta-via-concorsipubblici-localita-piacenza-occupazione-istruttore-amministrativo-contabile-posti-1",
+      "nome": "Località Piacenza Occupazione istruttore amministrativo contabile Posti 1",
       "tipo": "concorso",
       "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/roma",
+      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/piacenza",
       "data_pubblicazione": "",
       "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "848fa71cf6569f85677ddf9a131a79d249b6fd89",
+      "hash_contenuto": "fdd199008645c4af4d43023147e3e8707356d458",
       "notifica_topics": [
         "concorsi_pubblici"
       ]
     },
     {
-      "id": "gazzetta-via-concorsipubblici-ritta-metropolitana-di-roma-capitale-16-posti-di-istruttore-amministrativo",
-      "nome": "Ritta Metropolitana di Roma Capitale, 16 posti di istruttore amministrativo",
-      "tipo": "concorso",
-      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/roma-capitale-concorso-istruttore-amministrativo-roma-2027",
-      "data_pubblicazione": "2027-01-20",
-      "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "7ae5fa64746e5533de2fce89444e5d9dc3b13d34",
+      "id": "linkedin-orfani-guerra-sicilia-media-communication-specialist-the-italian-academy",
+      "nome": "Media & Communication Specialist — The Italian Academy",
+      "tipo": "categoria_protetta",
+      "ente": "LinkedIn — Orfani di guerra equiparati",
+      "link_ufficiale": "https://it.linkedin.com/jobs/view/media-communication-specialist-at-the-italian-academy-4496458248",
+      "data_pubblicazione": "",
+      "fonte_scraper": "linkedin-orfani-guerra-sicilia",
+      "hash_contenuto": "45412fc60fe2c225a4fc75a5d6b984091c4b6899",
       "notifica_topics": [
-        "concorsi_pubblici"
+        "categorie_protette"
+      ]
+    },
+    {
+      "id": "linkedin-orfani-guerra-sicilia-store-account-sicilia-adecco-outsourcing",
+      "nome": "Store Account - Sicilia — Adecco Outsourcing",
+      "tipo": "categoria_protetta",
+      "ente": "LinkedIn — Orfani di guerra equiparati",
+      "link_ufficiale": "https://it.linkedin.com/jobs/view/store-account-sicilia-at-adecco-outsourcing-4503168650",
+      "data_pubblicazione": "",
+      "fonte_scraper": "linkedin-orfani-guerra-sicilia",
+      "hash_contenuto": "7bffca8eb7c106085521564af7f53dd610a277dc",
+      "notifica_topics": [
+        "categorie_protette"
+      ]
+    },
+    {
+      "id": "linkedin-orfani-guerra-sicilia-tirocinante-ufficio-marketing-irritec",
+      "nome": "Tirocinante ufficio marketing — Irritec",
+      "tipo": "categoria_protetta",
+      "ente": "LinkedIn — Orfani di guerra equiparati",
+      "link_ufficiale": "https://it.linkedin.com/jobs/view/tirocinante-ufficio-marketing-at-irritec-4504694792",
+      "data_pubblicazione": "",
+      "fonte_scraper": "linkedin-orfani-guerra-sicilia",
+      "hash_contenuto": "b8ff30dcae856808a2f062924e3dd178b000fe9f",
+      "notifica_topics": [
+        "categorie_protette"
       ]
     }
   ],
@@ -101,6 +127,19 @@
       ]
     },
     {
+      "id": "linkedin-orfani-guerra-sicilia-addetto-a-punto-vendita-pt-20-ore-ragusa-gens-aurea-s-p-a",
+      "nome": "Addetto/a punto vendita PT 20 ore - Ragusa — GENS AUREA S.p.A.",
+      "tipo": "categoria_protetta",
+      "ente": "LinkedIn — Orfani di guerra equiparati",
+      "link_ufficiale": "https://it.linkedin.com/jobs/view/addetto-a-punto-vendita-pt-20-ore-ragusa-at-gens-aurea-s-p-a-4504860097",
+      "data_pubblicazione": "",
+      "fonte_scraper": "linkedin-orfani-guerra-sicilia",
+      "hash_contenuto": "fe36b82624ca489d5b3749ebc6ec69f81d605695",
+      "notifica_topics": [
+        "categorie_protette"
+      ]
+    },
+    {
       "id": "linkedin-orfani-guerra-sicilia-agente-di-commercio-messina-reca-italia-srl",
       "nome": "Agente di commercio - Messina — RECA Italia Srl",
       "tipo": "categoria_protetta",
@@ -124,6 +163,19 @@
       "hash_contenuto": "aa1dc25b2688060f08cfbba9b0f0bf96814dfd23",
       "notifica_topics": [
         "offerte_lavoro"
+      ]
+    },
+    {
+      "id": "linkedin-orfani-guerra-sicilia-avvio-della-procedura-di-interpello-dell-elenco-idonei-asmel-per-la-copertura-di",
+      "nome": "Avvio della procedura di interpello dell’Elenco Idonei ASMEL per la copertura di n.01 posto di Istruttore professionalità tecnica ex profilo di Istruttore Tecnico Geometra Cat C1 — Dipartimento della Funzione Pubblica",
+      "tipo": "categoria_protetta",
+      "ente": "LinkedIn — Orfani di guerra equiparati",
+      "link_ufficiale": "https://it.linkedin.com/jobs/view/avvio-della-procedura-di-interpello-dell%E2%80%99elenco-idonei-asmel-per-la-copertura-di-n-01-posto-di-istruttore-professionalit%C3%A0-tecnica-ex-profilo-di-istruttore-tecnico-geometra-cat-c1-at-dipartimento-della-funzione-pubblica-4500341785",
+      "data_pubblicazione": "",
+      "fonte_scraper": "linkedin-orfani-guerra-sicilia",
+      "hash_contenuto": "053e0416d245eeeca841ac6d24375f31feac7a7c",
+      "notifica_topics": [
+        "categorie_protette"
       ]
     },
     {
@@ -348,6 +400,19 @@
       ]
     },
     {
+      "id": "gazzetta-via-concorsipubblici-comune-di-piacenza-1-istruttore-amministrativo-contabile",
+      "nome": "Comune di Piacenza, 1 Istruttore Amministrativo contabile",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-piacenza-concorso-riservato-istruttore-amministrativo-contabile-piacenza-2026",
+      "data_pubblicazione": "2026-12-23",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "59ef30fad56c35f406f32679f336866958368762",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    },
+    {
       "id": "concorsipubblici-sicilia-comune-di-randazzo-2-istruttori-amministrativi",
       "nome": "Comune di Randazzo, 2 istruttori amministrativi",
       "tipo": "concorso",
@@ -452,6 +517,19 @@
       ]
     },
     {
+      "id": "linkedin-orfani-guerra-sicilia-primo-lavoro-e-formazione-direct-marketing-part-full-time-catania-loa-marketing",
+      "nome": "Primo lavoro e Formazione Direct Marketing - Part/Full Time Catania — LOA MARKETING",
+      "tipo": "categoria_protetta",
+      "ente": "LinkedIn — Orfani di guerra equiparati",
+      "link_ufficiale": "https://it.linkedin.com/jobs/view/primo-lavoro-e-formazione-direct-marketing-part-full-time-catania-at-loa-marketing-4505442614",
+      "data_pubblicazione": "",
+      "fonte_scraper": "linkedin-orfani-guerra-sicilia",
+      "hash_contenuto": "91d5e1679b487c716708c6244208a8e58fe03f94",
+      "notifica_topics": [
+        "categorie_protette"
+      ]
+    },
+    {
       "id": "linkedin-orfani-guerra-sicilia-programma-campus-ottici-abilitati-prima-esperienza-marsala-tp-grandvision-italy",
       "nome": "PROGRAMMA CAMPUS - ottici abilitati prima esperienza Marsala (TP) — GrandVision Italy",
       "tipo": "categoria_protetta",
@@ -498,10 +576,6 @@
     },
     {
       "source": "linkedin-orfani-guerra-messina",
-      "message": "HTTP 429"
-    },
-    {
-      "source": "linkedin-orfani-guerra-sicilia",
       "message": "HTTP 429"
     }
   ]
