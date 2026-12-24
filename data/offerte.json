@@ -4,7 +4,7 @@
   "regione_focus": "sicilia",
   "nota": "Esempi di partenza tarati sul profilo. Gli annunci reali e le scadenze cambiano spesso: verifica sempre il link ufficiale prima di candidarti.",
   "catalog_hash": "83bc668c7f4cba36faaedaab0903f0bc2ac94d49",
-  "generated_at": "2026-12-24T05:24:23.967Z",
+  "generated_at": "2026-12-24T13:29:07.966Z",
   "generated_by": "scripts/scraper/run.js",
   "offerte": [
     {
@@ -18560,7 +18560,7 @@
       "hash_contenuto": "4dcbf4fbe9fd10f80002042f4c93ef888b8a5214"
     }
   ],
-  "changed": true,
+  "changed": false,
   "source_errors": [
     {
       "source": "linkedin-lavoro-messina",
@@ -18568,6 +18568,10 @@
     },
     {
       "source": "linkedin-orfani-guerra-messina",
+      "message": "HTTP 429"
+    },
+    {
+      "source": "linkedin-orfani-guerra-sicilia",
       "message": "HTTP 429"
     }
   ]
