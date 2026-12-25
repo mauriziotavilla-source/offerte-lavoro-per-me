@@ -1,23 +1,49 @@
 {
-  "generated_at": "2026-12-25T05:07:23.498Z",
+  "generated_at": "2026-12-25T13:18:28.463Z",
   "source_run": "github-actions-scraper",
-  "catalog_hash": "fd58a810d28480e11ebe94eb5deffa4f4d64f330",
+  "catalog_hash": "536af7c2e5517eafa51cb1a70056e9b230a7e081",
   "counts": {
-    "nuovi": 1,
-    "aggiornati": 40
+    "nuovi": 3,
+    "aggiornati": 38
   },
   "nuovi": [
     {
-      "id": "gazzetta-via-concorsipubblici-localita-brescia-occupazione-collaboratore-amministrativo-posti-1",
-      "nome": "Località Brescia Occupazione collaboratore amministrativo Posti 1",
-      "tipo": "concorso",
-      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/brescia",
+      "id": "linkedin-lavoro-messina-avviso-pubblico-costituzione-di-una-long-list-di-esperti-per-titoli-esperienze-p",
+      "nome": "AVVISO PUBBLICO costituzione di una Long List di esperti, per titoli, esperienze professionali e colloquio, conferimento di Incarico Professionale a Partita IVA – PROFILO AMMINISTRATIVO — Dipartimento della Funzione Pubblica",
+      "tipo": "lavoro",
+      "ente": "LinkedIn",
+      "link_ufficiale": "https://it.linkedin.com/jobs/view/avviso-pubblico-costituzione-di-una-long-list-di-esperti-per-titoli-esperienze-professionali-e-colloquio-conferimento-di-incarico-professionale-a-partita-iva-%E2%80%93-profilo-amministrativo-at-dipartimento-della-funzione-pubblica-4499142393",
       "data_pubblicazione": "",
-      "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "4d05a251965071739890ee11409476134c8bc6c0",
+      "fonte_scraper": "linkedin-lavoro-messina",
+      "hash_contenuto": "e488eb95c11b0f70cca2e366cb01e1de0c5b48a9",
       "notifica_topics": [
-        "concorsi_pubblici"
+        "offerte_lavoro"
+      ]
+    },
+    {
+      "id": "linkedin-orfani-guerra-sicilia-comune-di-marsala-avviso-di-selezione-per-tre-posti-mediante-mobilita-volontaria",
+      "nome": "COMUNE DI MARSALA - AVVISO DI SELEZIONE PER TRE POSTI MEDIANTE MOBILITÀ VOLONTARIA ART. 30 D. LGS. 165/01 PER DIPENDENTI DELL'AREA ISTRUTTORI PROFILO ISTRUTTORE TECNICO GEOMETRA CCNL F.L. VIGENTE — Dipartimento della Funzione Pubblica",
+      "tipo": "categoria_protetta",
+      "ente": "LinkedIn — Orfani di guerra equiparati",
+      "link_ufficiale": "https://it.linkedin.com/jobs/view/comune-di-marsala-avviso-di-selezione-per-tre-posti-mediante-mobilit%C3%A0-volontaria-art-30-d-lgs-165-01-per-dipendenti-dell-area-istruttori-profilo-istruttore-tecnico-geometra-ccnl-f-l-vigente-at-dipartimento-della-funzione-pubblica-4495107075",
+      "data_pubblicazione": "",
+      "fonte_scraper": "linkedin-orfani-guerra-sicilia",
+      "hash_contenuto": "47f18fc96161664264f27e583170ec27a5499ce7",
+      "notifica_topics": [
+        "categorie_protette"
+      ]
+    },
+    {
+      "id": "linkedin-orfani-guerra-messina-ottici-abilitati-milazzo-me-salmoiraghi-vigano",
+      "nome": "Ottici Abilitati Milazzo (ME) — Salmoiraghi & Viganò",
+      "tipo": "categoria_protetta",
+      "ente": "LinkedIn — Orfani di guerra equiparati",
+      "link_ufficiale": "https://it.linkedin.com/jobs/view/ottici-abilitati-milazzo%C2%A0-me-at-salmoiraghi-vigan%C3%B2-4496973652",
+      "data_pubblicazione": "",
+      "fonte_scraper": "linkedin-orfani-guerra-messina",
+      "hash_contenuto": "eca5e32c8d7240aaecbbd3047c6c4bdd93a535ef",
+      "notifica_topics": [
+        "categorie_protette"
       ]
     }
   ],
@@ -361,19 +387,6 @@
       ]
     },
     {
-      "id": "gazzetta-via-concorsipubblici-comune-di-gallarate-1-istruttore-amministrativo",
-      "nome": "COMUNE DI GALLARATE , 1 ISTRUTTORE AMMINISTRATIVO",
-      "tipo": "concorso",
-      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-gallarate-avviso-istruttore-amministrativo-varese-2027",
-      "data_pubblicazione": "2027-01-06",
-      "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "1c951c5d5b432604c6c06324a020e0465f1eb2c2",
-      "notifica_topics": [
-        "concorsi_pubblici"
-      ]
-    },
-    {
       "id": "concorsipubblici-sicilia-comune-di-randazzo-2-istruttori-amministrativi",
       "nome": "Comune di Randazzo, 2 istruttori amministrativi",
       "tipo": "concorso",
@@ -382,19 +395,6 @@
       "data_pubblicazione": "2026-12-26",
       "fonte_scraper": "concorsipubblici-sicilia",
       "hash_contenuto": "89f58e1a11386f837073a7c5406154ce0949162b",
-      "notifica_topics": [
-        "concorsi_pubblici"
-      ]
-    },
-    {
-      "id": "gazzetta-via-concorsipubblici-concorso-collaboratore-amministrativo-brescia-2026-presso-azienda-socio-sanitari",
-      "nome": "Concorso collaboratore amministrativo Brescia 2026 presso Azienda Socio-Sanitaria Territoriale del Garda di Desenzano del Garda : Bando pubblico per 1 posti",
-      "tipo": "concorso",
-      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/azienda-socio-sanitaria-territoriale-del-garda-di-desenzano-del-garda-concorso-collaboratore-0",
-      "data_pubblicazione": "2026-12-24",
-      "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "845a3050ff3748a184aac0fc216f7eabb3e03cee",
       "notifica_topics": [
         "concorsi_pubblici"
       ]
@@ -543,18 +543,5 @@
       ]
     }
   ],
-  "errori_fonti": [
-    {
-      "source": "linkedin-lavoro-messina",
-      "message": "HTTP 429"
-    },
-    {
-      "source": "linkedin-orfani-guerra-messina",
-      "message": "HTTP 429"
-    },
-    {
-      "source": "linkedin-orfani-guerra-sicilia",
-      "message": "HTTP 429"
-    }
-  ]
+  "errori_fonti": []
 }
