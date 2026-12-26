@@ -1,47 +1,47 @@
 {
-  "generated_at": "2026-12-26T05:05:37.501Z",
+  "generated_at": "2026-12-26T12:38:38.965Z",
   "source_run": "github-actions-scraper",
-  "catalog_hash": "725432a36906484cd76bec8261a10049047182e9",
+  "catalog_hash": "3bee17bedc5e21bc344c6f9c739675436d094ec8",
   "counts": {
     "nuovi": 3,
     "aggiornati": 38
   },
   "nuovi": [
     {
-      "id": "gazzetta-via-concorsipubblici-comune-di-borgo-d-ale-1-istruttore-amministrativo",
-      "nome": "Comune di Borgo D’Ale, 1 Istruttore Amministrativo",
+      "id": "gazzetta-via-concorsipubblici-a-s-l-cn2-alba-bra-1-assistente-amministrativo",
+      "nome": "A.S.L. CN2 Alba-Bra, 1 assistente amministrativo",
       "tipo": "concorso",
       "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-borgo-dale-avviso-istruttore-amministrativo-vercelli-2026",
-      "data_pubblicazione": "2026-12-25",
+      "link_ufficiale": "https://www.concorsipubblici.com/azienda-sanitaria-locale-cn2-alba-bra-concorso-riservato-assistente-amministrativo-cuneo-2027",
+      "data_pubblicazione": "2027-01-21",
       "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "9f3a08eccaaec15c27b147b565e1e4c3ff9a5dae",
+      "hash_contenuto": "57d3af9003ac7d1f259afc5ed41d060702ea7d7b",
       "notifica_topics": [
         "concorsi_pubblici"
       ]
     },
     {
-      "id": "gazzetta-via-concorsipubblici-comune-di-platania-1-istruttore-amministrativo",
-      "nome": "Comune di Platania, 1 istruttore amministrativo",
+      "id": "gazzetta-via-concorsipubblici-localita-cuneo-occupazione-assistente-amministrativo-posti-1",
+      "nome": "Località Cuneo Occupazione assistente amministrativo Posti 1",
       "tipo": "concorso",
       "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-platania-concorso-istruttore-amministrativo-catanzaro-2026",
-      "data_pubblicazione": "2026-12-25",
-      "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "b85cfb738cbe973ab0ba09493cbc595ab3106b15",
-      "notifica_topics": [
-        "concorsi_pubblici"
-      ]
-    },
-    {
-      "id": "gazzetta-via-concorsipubblici-localita-catanzaro-occupazione-istruttore-amministrativo-posti-1",
-      "nome": "Località Catanzaro Occupazione istruttore amministrativo Posti 1",
-      "tipo": "concorso",
-      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/catanzaro",
+      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/cuneo",
       "data_pubblicazione": "",
       "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "ac4a434b9f515ad5d760f54db2bb7def2222577e",
+      "hash_contenuto": "b9a241944feb5257fc5d23bbcaebc5d788e5c26f",
+      "notifica_topics": [
+        "concorsi_pubblici"
+      ]
+    },
+    {
+      "id": "gazzetta-via-concorsipubblici-localita-roma-occupazione-istruttore-amministrativo-posti-16",
+      "nome": "Località Roma Occupazione istruttore amministrativo Posti 16",
+      "tipo": "concorso",
+      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
+      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/roma",
+      "data_pubblicazione": "",
+      "fonte_scraper": "gazzetta-via-concorsipubblici",
+      "hash_contenuto": "d13b14573b2e9fc68944558d388ff1ad6d774cc6",
       "notifica_topics": [
         "concorsi_pubblici"
       ]
@@ -546,14 +546,6 @@
   "errori_fonti": [
     {
       "source": "linkedin-lavoro-messina",
-      "message": "HTTP 429"
-    },
-    {
-      "source": "linkedin-orfani-guerra-messina",
-      "message": "HTTP 429"
-    },
-    {
-      "source": "linkedin-orfani-guerra-sicilia",
       "message": "HTTP 429"
     }
   ]
