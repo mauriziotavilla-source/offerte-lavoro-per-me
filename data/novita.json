@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-27T04:53:26.517Z",
+  "generated_at": "2026-12-27T12:50:57.959Z",
   "source_run": "github-actions-scraper",
-  "catalog_hash": "429908b1455ffdc505c5e7a9cca7b5d3870e8389",
+  "catalog_hash": "047be92c3e290eb2efcfe5c442752430e74e1bbb",
   "counts": {
     "nuovi": 1,
-    "aggiornati": 40
+    "aggiornati": 38
   },
   "nuovi": [
     {
-      "id": "gazzetta-via-concorsipubblici-localita-catanzaro-occupazione-istruttore-amministrativo-posti-3",
-      "nome": "Località Catanzaro Occupazione istruttore amministrativo Posti 3",
-      "tipo": "concorso",
-      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/catanzaro",
+      "id": "linkedin-orfani-guerra-sicilia-esperto-contabile-studio-alleruzzo",
+      "nome": "Esperto contabile — Studio Alleruzzo",
+      "tipo": "categoria_protetta",
+      "ente": "LinkedIn — Orfani di guerra equiparati",
+      "link_ufficiale": "https://it.linkedin.com/jobs/view/esperto-contabile-at-studio-alleruzzo-4506602578",
       "data_pubblicazione": "",
-      "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "5dc986d4554487994f39cb3a81d6e156963ea3f4",
+      "fonte_scraper": "linkedin-orfani-guerra-sicilia",
+      "hash_contenuto": "a9e35b6aa5514d8a6cd59c6c6dc2b36123173c3a",
       "notifica_topics": [
-        "concorsi_pubblici"
+        "categorie_protette"
       ]
     }
   ],
@@ -361,19 +361,6 @@
       ]
     },
     {
-      "id": "gazzetta-via-concorsipubblici-comune-di-la-valletta-brianza-1-istruttore-contabile",
-      "nome": "Comune di La Valletta Brianza, 1 Istruttore contabile",
-      "tipo": "concorso",
-      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-la-valletta-brianza-concorso-istruttore-contabile-lecco-2026",
-      "data_pubblicazione": "2026-12-26",
-      "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "52df5e20162b66285e7cdd60a33b2e88e17ec4a2",
-      "notifica_topics": [
-        "concorsi_pubblici"
-      ]
-    },
-    {
       "id": "concorsipubblici-sicilia-comune-di-randazzo-2-istruttori-amministrativi",
       "nome": "Comune di Randazzo, 2 istruttori amministrativi",
       "tipo": "concorso",
@@ -382,19 +369,6 @@
       "data_pubblicazione": "2026-12-26",
       "fonte_scraper": "concorsipubblici-sicilia",
       "hash_contenuto": "3bfac03dd36585d97d74ab278ee405ca6512991d",
-      "notifica_topics": [
-        "concorsi_pubblici"
-      ]
-    },
-    {
-      "id": "concorsipubblici-sicilia-comune-di-randazzo-2-istruttori-amministrativi",
-      "nome": "Comune di Randazzo, 2 istruttori amministrativi",
-      "tipo": "concorso",
-      "ente": "ConcorsiPubblici.com - Sicilia",
-      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-randazzo-concorso-istruttore-amministrativo-catania-2026-0",
-      "data_pubblicazione": "2026-12-26",
-      "fonte_scraper": "concorsipubblici-sicilia",
-      "hash_contenuto": "033312cc9a4bd34ceff26c2ae768b8bbbe30089a",
       "notifica_topics": [
         "concorsi_pubblici"
       ]
@@ -550,10 +524,6 @@
     },
     {
       "source": "linkedin-orfani-guerra-messina",
-      "message": "HTTP 429"
-    },
-    {
-      "source": "linkedin-orfani-guerra-sicilia",
       "message": "HTTP 429"
     }
   ]
