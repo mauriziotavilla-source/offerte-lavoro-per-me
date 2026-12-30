@@ -1,117 +1,12 @@
 {
-  "generated_at": "2026-12-29T23:14:52.565Z",
+  "generated_at": "2026-12-30T05:31:38.220Z",
   "source_run": "github-actions-scraper",
-  "catalog_hash": "da6cb5b125bde69fe8984d02772570ad2be9ef9a",
+  "catalog_hash": "e4371b8dbe77e4a11e5df753459dc76a0a1b3293",
   "counts": {
-    "nuovi": 8,
+    "nuovi": 0,
     "aggiornati": 39
   },
-  "nuovi": [
-    {
-      "id": "gazzetta-via-concorsipubblici-comune-di-bordighera-1-istruttore-amministrativo",
-      "nome": "Comune di Bordighera, 1 Istruttore amministrativo",
-      "tipo": "concorso",
-      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-bordighera-concorso-istruttore-amministrativo-imperia-2027",
-      "data_pubblicazione": "2027-01-28",
-      "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "94a9e98ecd7accd4840cb40771e4fe4a7d4f6ae6",
-      "notifica_topics": [
-        "concorsi_pubblici"
-      ]
-    },
-    {
-      "id": "gazzetta-via-concorsipubblici-comune-di-noli-1-istruttore-amministrativo-e-contabile",
-      "nome": "Comune di Noli, 1 Istruttore amministrativo e contabile",
-      "tipo": "concorso",
-      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-noli-concorso-istruttore-amministrativo-contabile-savona-2027",
-      "data_pubblicazione": "2027-01-28",
-      "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "d6bd225da120ecaa03d0cdd63b029a77f2fa2607",
-      "notifica_topics": [
-        "concorsi_pubblici"
-      ]
-    },
-    {
-      "id": "gazzetta-via-concorsipubblici-comune-di-sant-anastasia-concorso-per-2-istruttori-amministrativi-a-tempo-indete",
-      "nome": "Comune di Sant'Anastasia, concorso per 2 istruttori amministrativi a tempo indeterminato, staff del Sindaco",
-      "tipo": "concorso",
-      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-santanastasia-concorso-istruttore-amministrativo-napoli-2026-0",
-      "data_pubblicazione": "2026-12-29",
-      "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "6e944304dbbf55ea3a84e71775db75a3fe85b05e",
-      "notifica_topics": [
-        "concorsi_pubblici"
-      ]
-    },
-    {
-      "id": "gazzetta-via-concorsipubblici-istituto-nazionale-di-fisica-nucleare-1-collaboratore-amministrativo",
-      "nome": "Istituto Nazionale di Fisica Nucleare, 1 collaboratore amministrativo",
-      "tipo": "concorso",
-      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/istituto-nazionale-di-fisica-nucleare-concorso-collaboratore-amministrativo-cagliari-2026",
-      "data_pubblicazione": "2026-12-29",
-      "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "0a2111cd5226c6c33f66cde8fea5c8e7464c9633",
-      "notifica_topics": [
-        "concorsi_pubblici"
-      ]
-    },
-    {
-      "id": "gazzetta-via-concorsipubblici-localita-imperia-occupazione-istruttore-amministrativo-posti-1",
-      "nome": "Località Imperia Occupazione istruttore amministrativo Posti 1",
-      "tipo": "concorso",
-      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/imperia",
-      "data_pubblicazione": "",
-      "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "10b492817861cc91fbf84cdf3c8ecc67e155a185",
-      "notifica_topics": [
-        "concorsi_pubblici"
-      ]
-    },
-    {
-      "id": "concorsipubblici-sicilia-localita-palermo-occupazione-assistente-amministrativo-posti-1",
-      "nome": "Località Palermo Occupazione assistente amministrativo Posti 1",
-      "tipo": "concorso",
-      "ente": "ConcorsiPubblici.com - Sicilia",
-      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/palermo",
-      "data_pubblicazione": "",
-      "fonte_scraper": "concorsipubblici-sicilia",
-      "hash_contenuto": "979c307536c128dc0222e916c3cdfd7c926a3694",
-      "notifica_topics": [
-        "concorsi_pubblici"
-      ]
-    },
-    {
-      "id": "gazzetta-via-concorsipubblici-localita-savona-occupazione-istruttore-amministrativo-contabile-posti-1",
-      "nome": "Località Savona Occupazione istruttore amministrativo contabile Posti 1",
-      "tipo": "concorso",
-      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/savona",
-      "data_pubblicazione": "",
-      "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "9b466740fe4778132607440d82ca78e20b3b03ca",
-      "notifica_topics": [
-        "concorsi_pubblici"
-      ]
-    },
-    {
-      "id": "gazzetta-via-concorsipubblici-localita-verona-occupazione-collaboratore-amministrativo-posti-3",
-      "nome": "Località Verona Occupazione collaboratore amministrativo Posti 3",
-      "tipo": "concorso",
-      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/verona",
-      "data_pubblicazione": "",
-      "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "066663b85e459e300f70bc7eee59c455c3eca7df",
-      "notifica_topics": [
-        "concorsi_pubblici"
-      ]
-    }
-  ],
+  "nuovi": [],
   "aggiornati": [
     {
       "id": "linkedin-orfani-guerra-messina-addett-vendite-cx-team-member-foot-locker",
