@@ -1,34 +1,21 @@
 {
-  "generated_at": "2026-12-31T05:34:06.974Z",
+  "generated_at": "2026-12-31T14:02:57.302Z",
   "source_run": "github-actions-scraper",
-  "catalog_hash": "92cbeadf94760c4aa68745f81162356c18b27cc9",
+  "catalog_hash": "410c6faaf92630520dd986161f32dd8e134c0449",
   "counts": {
-    "nuovi": 2,
-    "aggiornati": 36
+    "nuovi": 1,
+    "aggiornati": 35
   },
   "nuovi": [
     {
-      "id": "concorsipubblici-sicilia-localita-catania-occupazione-istruttore-direttivo-amministrativo-contabile-posti",
-      "nome": "Località Catania Occupazione istruttore direttivo amministrativo contabile Posti 1",
-      "tipo": "concorso",
-      "ente": "ConcorsiPubblici.com - Sicilia",
-      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/catania",
-      "data_pubblicazione": "",
-      "fonte_scraper": "concorsipubblici-sicilia",
-      "hash_contenuto": "2fd1221a962a17bb4a50385f306f1e0ad89aed3d",
-      "notifica_topics": [
-        "concorsi_pubblici"
-      ]
-    },
-    {
-      "id": "gazzetta-via-concorsipubblici-localita-salerno-occupazione-operatore-amministrativo-posti-2",
-      "nome": "Località Salerno Occupazione operatore amministrativo Posti 2",
+      "id": "gazzetta-via-concorsipubblici-comune-di-grado-1-istruttore-amministrativo",
+      "nome": "Comune di Grado, 1 istruttore amministrativo",
       "tipo": "concorso",
       "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/concorsi/regione/loc/salerno",
-      "data_pubblicazione": "",
+      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-grado-concorso-istruttore-amministrativo-gorizia-2027",
+      "data_pubblicazione": "2027-01-28",
       "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "17793581404498c7bdba11cf6e191d9a1669757e",
+      "hash_contenuto": "af91f14c6f3c491f39d3ba40fdb07d251af7161d",
       "notifica_topics": [
         "concorsi_pubblici"
       ]
@@ -322,19 +309,6 @@
       ]
     },
     {
-      "id": "gazzetta-via-concorsipubblici-comune-di-genova-19-istruttori-amministrativi",
-      "nome": "Comune di Genova, 19 Istruttori Amministrativi",
-      "tipo": "concorso",
-      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-genova-concorso-istruttore-amministrativo-genova-2026-1",
-      "data_pubblicazione": "2026-12-30",
-      "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "471f1a3ac1d0752643347a37a4138032b2e293c0",
-      "notifica_topics": [
-        "concorsi_pubblici"
-      ]
-    },
-    {
       "id": "gazzetta-via-concorsipubblici-comune-di-noli-1-istruttore-amministrativo-e-contabile",
       "nome": "Comune di Noli, 1 Istruttore amministrativo e contabile",
       "tipo": "concorso",
@@ -348,14 +322,14 @@
       ]
     },
     {
-      "id": "gazzetta-via-concorsipubblici-comunita-montana-alburni-concorso-per-2-operatori-amministrativi-a-tempo-indeter",
-      "nome": "Comunità Montana Alburni, concorso per 2 operatori amministrativi a tempo indeterminato",
+      "id": "gazzetta-via-concorsipubblici-comune-di-san-canzian-d-isonzo-1-istruttore-amministrativo",
+      "nome": "Comune di San Canzian d'Isonzo, 1 istruttore amministrativo",
       "tipo": "concorso",
       "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "link_ufficiale": "https://www.concorsipubblici.com/comunita-montana-alburni-concorso-operatore-amministrativo-salerno-2026",
-      "data_pubblicazione": "2026-12-30",
+      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-san-canzian-disonzo-concorso-istruttore-amministrativo-gorizia-2027-0",
+      "data_pubblicazione": "2027-01-28",
       "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "hash_contenuto": "34ac9aa69b8e6da43f4f0adbd98700d59a2d9913",
+      "hash_contenuto": "aa53ac88fef40e38c314911418acfc49eda22f08",
       "notifica_topics": [
         "concorsi_pubblici"
       ]
