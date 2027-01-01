@@ -1,10 +1,10 @@
 {
-  "ultimo_aggiornamento": "2026-12-31",
-  "versione": 594,
+  "ultimo_aggiornamento": "2027-01-01",
+  "versione": 595,
   "regione_focus": "sicilia",
   "nota": "Esempi di partenza tarati sul profilo. Gli annunci reali e le scadenze cambiano spesso: verifica sempre il link ufficiale prima di candidarti.",
-  "catalog_hash": "f716bd0d4f7ab0ff04005d26623d51a0a3370e3b",
-  "generated_at": "2026-12-31T23:15:55.093Z",
+  "catalog_hash": "17cf10a8d16e89740f7f65fc5a518ec07a3e5721",
+  "generated_at": "2027-01-01T05:54:17.100Z",
   "generated_by": "scripts/scraper/run.js",
   "offerte": [
     {
@@ -2629,56 +2629,6 @@
       "hash_contenuto": "053e0416d245eeeca841ac6d24375f31feac7a7c"
     },
     {
-      "id": "regione-sicilia-l68-enti-pubblici-messina-avvisi-l-68-mese-di-dicembre-2026-enti-pubblici-signed-pdf-cpi-messina",
-      "nome": "avvisi_l.68_mese_di_dicembre_2026_enti_pubblici_signed.pdf (CPI Messina)",
-      "ente": "Regione Siciliana — Avviamenti art. 18 (CPI Messina)",
-      "tipo": "categoria_protetta",
-      "aree": [
-        "amministrazione"
-      ],
-      "stato": "aperto",
-      "sede": "Messina",
-      "modalita": "",
-      "contratto": "",
-      "retribuzione": "",
-      "descrizione_breve": "Avviso L.68/99 — CPI Messina e Villafranca Tirrena. avvisi_l.68_mese_di_dicembre_2026_enti_pubblici_signed.pdf 14-DIC-2026 Avvisi a chiamata",
-      "partecipazione": "Verifica i requisiti sull'annuncio ufficiale. Sede indicativa: Messina.",
-      "scadenze": [
-        {
-          "fase": "Fine validità stimata",
-          "data": "2027-02-14",
-          "note": "Calcolata dal titolo/testo del bando"
-        }
-      ],
-      "requisiti": [
-        "Verificare requisiti sull'annuncio ufficiale"
-      ],
-      "documenti": [
-        "Curriculum aggiornato"
-      ],
-      "profili": [
-        "Orfani di guerra equiparati — CPI Messina art. 18"
-      ],
-      "link_ufficiale": "https://www.regione.sicilia.it/system/files/2026-12/avvisi_l.68_mese_di_dicembre_2026_enti_pubblici_signed.pdf",
-      "checklist": [
-        "Aprire il bando ufficiale e leggere requisiti e riserve",
-        "Verificare titolo di studio e requisiti generali",
-        "Preparare SPID e documentazione",
-        "Presentare domanda (inPA) entro la scadenza"
-      ],
-      "regioni_ammesse": [
-        "sicilia"
-      ],
-      "data_pubblicazione": "",
-      "fonte_scraper": "regione-sicilia-l68-enti-pubblici-messina",
-      "url_origine": "https://www.regione.sicilia.it/istituzioni/regione/strutture-regionali/assessorato-famiglia-politiche-sociali-lavoro/dipartimento-lavoro-impiego-orientamento-servizi-attivita-formative/2026-avviamenti-enti-pubblici-legge-n-681999",
-      "rilevato_il": "2026-12-31",
-      "notifica_topics": [
-        "categorie_protette"
-      ],
-      "hash_contenuto": "771cba539e12307d60b49de695178d1f0d5c6b23"
-    },
-    {
       "id": "linkedin-orfani-guerra-messina-avviso-di-interpello-interno-per-manifestazione-di-interesse-ricontrattualizzaz-",
       "nome": "AVVISO DI INTERPELLO INTERNO per manifestazione di interesse ricontrattualizzaz n90 rapp di lavoro tempo parz incremento permanente a 28 orario settle di lavoro tutte le Aree professionali dell’Ente — Dipartimento della Funzione Pubblica",
       "ente": "LinkedIn — Orfani di guerra equiparati",
@@ -2974,56 +2924,6 @@
       "hash_contenuto": "cc8b5b6d9927e1012bad3ddf230826f2b91c2f48"
     },
     {
-      "id": "regione-sicilia-l68-enti-pubblici-messina-avviso-di-censimento-per-linserimento-nellelenco-delle-persone-con-disabilita-ps",
-      "nome": "avviso_di_censimento_per_linserimento_nellelenco_delle_persone_con_disabilita_psichica_art._1_co.5_l.r._27_maggio_2026_n._12.pdf (CPI Messina)",
-      "ente": "Regione Siciliana — Avviamenti art. 18 (CPI Messina)",
-      "tipo": "categoria_protetta",
-      "aree": [
-        "amministrazione"
-      ],
-      "stato": "aperto",
-      "sede": "Messina",
-      "modalita": "",
-      "contratto": "",
-      "retribuzione": "",
-      "descrizione_breve": "Avviso L.68/99 — CPI Messina e Villafranca Tirrena. avviso_di_censimento_per_linserimento_nellelenco_delle_persone_con_disabilita_psichica_art._1_co.5_l.r._27_maggio_2026_n._12.pdf 16-NOV-2026 - Censimento delle persone con disabilità psichica iscritte al coll",
-      "partecipazione": "Verifica i requisiti sull'annuncio ufficiale. Sede indicativa: Messina.",
-      "scadenze": [
-        {
-          "fase": "Fine validità stimata",
-          "data": "2026-12-31",
-          "note": "Calcolata dal titolo/testo del bando"
-        }
-      ],
-      "requisiti": [
-        "Verificare requisiti sull'annuncio ufficiale"
-      ],
-      "documenti": [
-        "Curriculum aggiornato"
-      ],
-      "profili": [
-        "Orfani di guerra equiparati — CPI Messina art. 18"
-      ],
-      "link_ufficiale": "https://www.regione.sicilia.it/system/files/2026-11/avviso_di_censimento_per_linserimento_nellelenco_delle_persone_con_disabilita_psichica_art._1_co.5_l.r._27_maggio_2026_n._12.pdf",
-      "checklist": [
-        "Aprire il bando ufficiale e leggere requisiti e riserve",
-        "Verificare titolo di studio e requisiti generali",
-        "Preparare SPID e documentazione",
-        "Presentare domanda (inPA) entro la scadenza"
-      ],
-      "regioni_ammesse": [
-        "sicilia"
-      ],
-      "data_pubblicazione": "",
-      "fonte_scraper": "regione-sicilia-l68-enti-pubblici-messina",
-      "url_origine": "https://www.regione.sicilia.it/istituzioni/regione/strutture-regionali/assessorato-famiglia-politiche-sociali-lavoro/dipartimento-lavoro-impiego-orientamento-servizi-attivita-formative/2026-avviamenti-enti-pubblici-legge-n-681999",
-      "rilevato_il": "2026-12-31",
-      "notifica_topics": [
-        "categorie_protette"
-      ],
-      "hash_contenuto": "8a725a6ffd8bd4c3b12ac6313f146905154a3ca1"
-    },
-    {
       "id": "linkedin-orfani-guerra-messina-azienda-per-il-governo-della-sanita-della-regione-calabria-azienda-zero-incarico",
       "nome": "AZIENDA PER IL GOVERNO DELLA SANITÀ DELLA REGIONE CALABRIA-AZIENDA ZERO-INCARICO QUINQUENNALE DIRETTORE STRUTTURA COMPLESSA CENTRO SALUTE MENTALE (CSM) - BASSO TIRRENO PRESSO ASP DI REGGIO CALABRIA — Dipartimento della Funzione Pubblica",
       "ente": "LinkedIn — Orfani di guerra equiparati",
@@ -3072,57 +2972,6 @@
         "categorie_protette"
       ],
       "hash_contenuto": "c249bd64d2b33abec41478103d4356161660f1d3"
-    },
-    {
-      "id": "gazzetta-via-concorsipubblici-azienda-pubblica-di-servizi-alla-persona-casa-di-riposo-mosca-1-collaboratore-am",
-      "nome": "Azienda Pubblica di Servizi alla persona casa di Riposo Mosca, 1 collaboratore amministrativo professionale",
-      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "tipo": "concorso",
-      "aree": [
-        "contabilita",
-        "amministrazione"
-      ],
-      "stato": "aperto",
-      "sede": "Italia",
-      "modalita": "",
-      "contratto": "",
-      "retribuzione": "",
-      "descrizione_breve": "Azienda Pubblica di Servizi alla persona casa di Riposo Mosca, 1 collaboratore amministrativo professionale Ente Casa Di Riposo Mosca Scadenza 31/12/2026 Dettagli Località Perugia Occupazione collaboratore amministrativo professionale Posti 1 avviso pubblico, ",
-      "partecipazione": "Verifica i requisiti sull'annuncio ufficiale. Sede indicativa: Italia.",
-      "scadenze": [
-        {
-          "fase": "Invio candidatura",
-          "data": "2026-12-31",
-          "note": ""
-        }
-      ],
-      "requisiti": [
-        "Verificare requisiti sull'annuncio ufficiale"
-      ],
-      "documenti": [
-        "Curriculum aggiornato"
-      ],
-      "profili": [
-        "Profilo contabile/amministrativo"
-      ],
-      "link_ufficiale": "https://www.concorsipubblici.com/casa-di-riposo-mosca-concorso-collaboratore-amministrativo-professionale-perugia-2026",
-      "checklist": [
-        "Aprire il bando ufficiale e leggere requisiti e riserve",
-        "Verificare titolo di studio e requisiti generali",
-        "Preparare SPID e documentazione",
-        "Presentare domanda (inPA) entro la scadenza"
-      ],
-      "regioni_ammesse": [
-        "tutta_italia"
-      ],
-      "data_pubblicazione": "2026-12-31",
-      "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "url_origine": "https://www.concorsipubblici.com/concorsi/gazzetta-ufficiale",
-      "rilevato_il": "2026-12-07",
-      "notifica_topics": [
-        "concorsi_pubblici"
-      ],
-      "hash_contenuto": "caf361328e2ecf53d522e5a1bad35a4a280bfdc2"
     },
     {
       "id": "gazzetta-via-concorsipubblici-azienda-unita-sanitaria-locale-di-ferrara-6-posti-di-assistente-amministrativo",
@@ -3174,57 +3023,6 @@
         "concorsi_pubblici"
       ],
       "hash_contenuto": "b4012c272db26983a1a25b3bda7b928017f54954"
-    },
-    {
-      "id": "gazzetta-via-concorsipubblici-azienda-usl-di-viterbo-3-collaboratore-amministrativo-professionale",
-      "nome": "Azienda USL di Viterbo, 3 collaboratore amministrativo professionale",
-      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "tipo": "concorso",
-      "aree": [
-        "contabilita",
-        "amministrazione"
-      ],
-      "stato": "aperto",
-      "sede": "Italia",
-      "modalita": "",
-      "contratto": "",
-      "retribuzione": "",
-      "descrizione_breve": "Azienda USL di Viterbo, 3 collaboratore amministrativo professionale Ente Azienda unita' sanitaria locale di Viterbo Scadenza 31/12/2026 Dettagli Località Viterbo Occupazione collaboratore amministrativo professionale Posti 3 Concorso pubblico, per titoli ed e",
-      "partecipazione": "Verifica i requisiti sull'annuncio ufficiale. Sede indicativa: Italia.",
-      "scadenze": [
-        {
-          "fase": "Invio candidatura",
-          "data": "2026-12-31",
-          "note": ""
-        }
-      ],
-      "requisiti": [
-        "Verificare requisiti sull'annuncio ufficiale"
-      ],
-      "documenti": [
-        "Curriculum aggiornato"
-      ],
-      "profili": [
-        "Profilo contabile/amministrativo"
-      ],
-      "link_ufficiale": "https://www.concorsipubblici.com/azienda-unita-sanitaria-locale-di-viterbo-concorso-collaboratore-amministrativo-professionale-2",
-      "checklist": [
-        "Aprire il bando ufficiale e leggere requisiti e riserve",
-        "Verificare titolo di studio e requisiti generali",
-        "Preparare SPID e documentazione",
-        "Presentare domanda (inPA) entro la scadenza"
-      ],
-      "regioni_ammesse": [
-        "tutta_italia"
-      ],
-      "data_pubblicazione": "2026-12-31",
-      "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "url_origine": "https://www.concorsipubblici.com/concorsi/gazzetta-ufficiale",
-      "rilevato_il": "2026-12-07",
-      "notifica_topics": [
-        "concorsi_pubblici"
-      ],
-      "hash_contenuto": "ac1d2cf84e16244eba77aa8541dc0f6b717d12b7"
     },
     {
       "id": "linkedin-lavoro-messina-back-office-amministrativo-e-operativo-mepa-marketplace-logistics-da-inserire-ne",
@@ -5213,7 +5011,7 @@
       "data_pubblicazione": "2027-01-28",
       "fonte_scraper": "gazzetta-via-concorsipubblici",
       "url_origine": "https://www.concorsipubblici.com/concorsi/gazzetta-ufficiale",
-      "rilevato_il": "2026-12-31",
+      "rilevato_il": "2027-01-01",
       "notifica_topics": [
         "concorsi_pubblici"
       ],
@@ -5315,7 +5113,7 @@
       "data_pubblicazione": "2027-01-30",
       "fonte_scraper": "gazzetta-via-concorsipubblici",
       "url_origine": "https://www.concorsipubblici.com/concorsi/gazzetta-ufficiale",
-      "rilevato_il": "2026-12-31",
+      "rilevato_il": "2027-01-01",
       "notifica_topics": [
         "concorsi_pubblici"
       ],
@@ -5371,108 +5169,6 @@
         "concorsi_pubblici"
       ],
       "hash_contenuto": "7c3e86055711de5efd473a154a50de6a5a6eb9b1"
-    },
-    {
-      "id": "gazzetta-via-concorsipubblici-comune-di-como-1-istruttore-amministrativo",
-      "nome": "Comune di Como, 1 Istruttore amministrativo",
-      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "tipo": "concorso",
-      "aree": [
-        "contabilita",
-        "amministrazione"
-      ],
-      "stato": "aperto",
-      "sede": "Italia",
-      "modalita": "",
-      "contratto": "",
-      "retribuzione": "",
-      "descrizione_breve": "Comune di Como, 1 Istruttore amministrativo Ente Comune di Como Scadenza 31/12/2026 Dettagli Località Como Occupazione istruttore amministrativo Posti 1 Comune di Como È indetto concorso pubblico, per soli esami, per la copertura di n. 1 posto nel profilo prof",
-      "partecipazione": "Verifica i requisiti sull'annuncio ufficiale. Sede indicativa: Italia.",
-      "scadenze": [
-        {
-          "fase": "Invio candidatura",
-          "data": "2026-12-31",
-          "note": ""
-        }
-      ],
-      "requisiti": [
-        "Verificare requisiti sull'annuncio ufficiale"
-      ],
-      "documenti": [
-        "Curriculum aggiornato"
-      ],
-      "profili": [
-        "Profilo contabile/amministrativo"
-      ],
-      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-como-concorso-istruttore-amministrativo-como-2026-1",
-      "checklist": [
-        "Aprire il bando ufficiale e leggere requisiti e riserve",
-        "Verificare titolo di studio e requisiti generali",
-        "Preparare SPID e documentazione",
-        "Presentare domanda (inPA) entro la scadenza"
-      ],
-      "regioni_ammesse": [
-        "tutta_italia"
-      ],
-      "data_pubblicazione": "2026-12-31",
-      "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "url_origine": "https://www.concorsipubblici.com/concorsi/gazzetta-ufficiale",
-      "rilevato_il": "2026-12-07",
-      "notifica_topics": [
-        "concorsi_pubblici"
-      ],
-      "hash_contenuto": "115510a442dee58841616e8cb2de73caf0c5d06c"
-    },
-    {
-      "id": "gazzetta-via-concorsipubblici-comune-di-como-5-istruttore-amministrativo",
-      "nome": "Comune di Como, 5 Istruttore amministrativo",
-      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "tipo": "concorso",
-      "aree": [
-        "contabilita",
-        "amministrazione"
-      ],
-      "stato": "aperto",
-      "sede": "Italia",
-      "modalita": "",
-      "contratto": "",
-      "retribuzione": "",
-      "descrizione_breve": "Comune di Como, 5 Istruttore amministrativo Ente Comune di Como Scadenza 31/12/2026 Dettagli Località Como Occupazione istruttore amministrativo Posti 5 Comune di Como È indetto concorso pubblico, per soli esami, per la copertura di n. 5 posti nel profilo prof",
-      "partecipazione": "Verifica i requisiti sull'annuncio ufficiale. Sede indicativa: Italia.",
-      "scadenze": [
-        {
-          "fase": "Invio candidatura",
-          "data": "2026-12-31",
-          "note": ""
-        }
-      ],
-      "requisiti": [
-        "Verificare requisiti sull'annuncio ufficiale"
-      ],
-      "documenti": [
-        "Curriculum aggiornato"
-      ],
-      "profili": [
-        "Profilo contabile/amministrativo"
-      ],
-      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-como-concorso-istruttore-amministrativo-como-2026-0",
-      "checklist": [
-        "Aprire il bando ufficiale e leggere requisiti e riserve",
-        "Verificare titolo di studio e requisiti generali",
-        "Preparare SPID e documentazione",
-        "Presentare domanda (inPA) entro la scadenza"
-      ],
-      "regioni_ammesse": [
-        "tutta_italia"
-      ],
-      "data_pubblicazione": "2026-12-31",
-      "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "url_origine": "https://www.concorsipubblici.com/concorsi/gazzetta-ufficiale",
-      "rilevato_il": "2026-12-07",
-      "notifica_topics": [
-        "concorsi_pubblici"
-      ],
-      "hash_contenuto": "a79b0a359f1f84fa660e07e2b2d67a15c22dc423"
     },
     {
       "id": "gazzetta-via-concorsipubblici-comune-di-cuneo-1-istruttore-amministrativo",
@@ -5570,7 +5266,7 @@
       "data_pubblicazione": "2027-01-28",
       "fonte_scraper": "gazzetta-via-concorsipubblici",
       "url_origine": "https://www.concorsipubblici.com/concorsi/gazzetta-ufficiale",
-      "rilevato_il": "2026-12-31",
+      "rilevato_il": "2027-01-01",
       "notifica_topics": [
         "concorsi_pubblici"
       ],
@@ -5621,7 +5317,7 @@
       "data_pubblicazione": "2027-01-28",
       "fonte_scraper": "gazzetta-via-concorsipubblici",
       "url_origine": "https://www.concorsipubblici.com/concorsi/gazzetta-ufficiale",
-      "rilevato_il": "2026-12-31",
+      "rilevato_il": "2027-01-01",
       "notifica_topics": [
         "concorsi_pubblici"
       ],
@@ -5672,7 +5368,7 @@
       "data_pubblicazione": "2027-01-28",
       "fonte_scraper": "gazzetta-via-concorsipubblici",
       "url_origine": "https://www.concorsipubblici.com/concorsi/gazzetta-ufficiale",
-      "rilevato_il": "2026-12-31",
+      "rilevato_il": "2027-01-01",
       "notifica_topics": [
         "concorsi_pubblici"
       ],
@@ -5978,62 +5674,11 @@
       "data_pubblicazione": "2027-01-28",
       "fonte_scraper": "gazzetta-via-concorsipubblici",
       "url_origine": "https://www.concorsipubblici.com/concorsi/gazzetta-ufficiale",
-      "rilevato_il": "2026-12-31",
+      "rilevato_il": "2027-01-01",
       "notifica_topics": [
         "concorsi_pubblici"
       ],
       "hash_contenuto": "f606ec3412e117b79231156b09b270606ed6ffca"
-    },
-    {
-      "id": "gazzetta-via-concorsipubblici-comune-di-genova-19-istruttori-amministrativi",
-      "nome": "Comune di Genova, 19 Istruttori Amministrativi",
-      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "tipo": "concorso",
-      "aree": [
-        "contabilita",
-        "amministrazione"
-      ],
-      "stato": "chiuso",
-      "sede": "Italia",
-      "modalita": "",
-      "contratto": "",
-      "retribuzione": "",
-      "descrizione_breve": "Comune di Genova, 19 Istruttori Amministrativi Ente Comune di Genova Scadenza 30/12/2026 Scaduto Dettagli Località Genova Occupazione istruttore amministrativo Posti 19 concorso pubblico, per esami, per l’assunzione a tempo pieno e indeterminato di n. 19 Istru",
-      "partecipazione": "Verifica i requisiti sull'annuncio ufficiale. Sede indicativa: Italia.",
-      "scadenze": [
-        {
-          "fase": "Invio candidatura",
-          "data": "2026-12-30",
-          "note": ""
-        }
-      ],
-      "requisiti": [
-        "Verificare requisiti sull'annuncio ufficiale"
-      ],
-      "documenti": [
-        "Curriculum aggiornato"
-      ],
-      "profili": [
-        "Profilo contabile/amministrativo"
-      ],
-      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-genova-concorso-istruttore-amministrativo-genova-2026-1",
-      "checklist": [
-        "Aprire il bando ufficiale e leggere requisiti e riserve",
-        "Verificare titolo di studio e requisiti generali",
-        "Preparare SPID e documentazione",
-        "Presentare domanda (inPA) entro la scadenza"
-      ],
-      "regioni_ammesse": [
-        "tutta_italia"
-      ],
-      "data_pubblicazione": "2026-12-30",
-      "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "url_origine": "https://www.concorsipubblici.com/concorsi/gazzetta-ufficiale",
-      "rilevato_il": "2026-12-31",
-      "notifica_topics": [
-        "concorsi_pubblici"
-      ],
-      "hash_contenuto": "471f1a3ac1d0752643347a37a4138032b2e293c0"
     },
     {
       "id": "gazzetta-via-concorsipubblici-comune-di-ghedi-1-istruttore-amministrativo-contabile",
@@ -6131,7 +5776,7 @@
       "data_pubblicazione": "2027-01-28",
       "fonte_scraper": "gazzetta-via-concorsipubblici",
       "url_origine": "https://www.concorsipubblici.com/concorsi/gazzetta-ufficiale",
-      "rilevato_il": "2026-12-31",
+      "rilevato_il": "2027-01-01",
       "notifica_topics": [
         "concorsi_pubblici"
       ],
@@ -6691,7 +6336,7 @@
       "data_pubblicazione": "2027-01-30",
       "fonte_scraper": "gazzetta-via-concorsipubblici",
       "url_origine": "https://www.concorsipubblici.com/concorsi/gazzetta-ufficiale",
-      "rilevato_il": "2026-12-31",
+      "rilevato_il": "2027-01-01",
       "notifica_topics": [
         "concorsi_pubblici"
       ],
@@ -6742,7 +6387,7 @@
       "data_pubblicazione": "2027-01-28",
       "fonte_scraper": "gazzetta-via-concorsipubblici",
       "url_origine": "https://www.concorsipubblici.com/concorsi/gazzetta-ufficiale",
-      "rilevato_il": "2026-12-31",
+      "rilevato_il": "2027-01-01",
       "notifica_topics": [
         "concorsi_pubblici"
       ],
@@ -6793,7 +6438,7 @@
       "data_pubblicazione": "2027-01-28",
       "fonte_scraper": "gazzetta-via-concorsipubblici",
       "url_origine": "https://www.concorsipubblici.com/concorsi/gazzetta-ufficiale",
-      "rilevato_il": "2026-12-31",
+      "rilevato_il": "2027-01-01",
       "notifica_topics": [
         "concorsi_pubblici"
       ],
@@ -7149,7 +6794,7 @@
       "data_pubblicazione": "2027-01-28",
       "fonte_scraper": "gazzetta-via-concorsipubblici",
       "url_origine": "https://www.concorsipubblici.com/concorsi/gazzetta-ufficiale",
-      "rilevato_il": "2026-12-31",
+      "rilevato_il": "2027-01-01",
       "notifica_topics": [
         "concorsi_pubblici"
       ],
@@ -7200,7 +6845,7 @@
       "data_pubblicazione": "2027-01-28",
       "fonte_scraper": "gazzetta-via-concorsipubblici",
       "url_origine": "https://www.concorsipubblici.com/concorsi/gazzetta-ufficiale",
-      "rilevato_il": "2026-12-31",
+      "rilevato_il": "2027-01-01",
       "notifica_topics": [
         "concorsi_pubblici"
       ],
@@ -7309,57 +6954,6 @@
       "hash_contenuto": "564c76aa9adf7ccb884cfa1718776f1717e43325"
     },
     {
-      "id": "gazzetta-via-concorsipubblici-comune-di-tavernerio-1-istruttore-contabile",
-      "nome": "Comune di Tavernerio, 1 Istruttore contabile",
-      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "tipo": "concorso",
-      "aree": [
-        "contabilita",
-        "amministrazione"
-      ],
-      "stato": "aperto",
-      "sede": "Italia",
-      "modalita": "",
-      "contratto": "",
-      "retribuzione": "",
-      "descrizione_breve": "Comune di Tavernerio, 1 Istruttore contabile Ente Comune di Tavernerio Scadenza 31/12/2026 Dettagli Località Como Occupazione istruttore contabile Posti 1 È indetta selezione pubblica, per soli esami per l’assunzione di una unità di personale con contratto di ",
-      "partecipazione": "Verifica i requisiti sull'annuncio ufficiale. Sede indicativa: Italia.",
-      "scadenze": [
-        {
-          "fase": "Invio candidatura",
-          "data": "2026-12-31",
-          "note": ""
-        }
-      ],
-      "requisiti": [
-        "Verificare requisiti sull'annuncio ufficiale"
-      ],
-      "documenti": [
-        "Curriculum aggiornato"
-      ],
-      "profili": [
-        "Profilo contabile/amministrativo"
-      ],
-      "link_ufficiale": "https://www.concorsipubblici.com/comune-di-tavernerio-concorso-istruttore-contabile-como-2026",
-      "checklist": [
-        "Aprire il bando ufficiale e leggere requisiti e riserve",
-        "Verificare titolo di studio e requisiti generali",
-        "Preparare SPID e documentazione",
-        "Presentare domanda (inPA) entro la scadenza"
-      ],
-      "regioni_ammesse": [
-        "tutta_italia"
-      ],
-      "data_pubblicazione": "2026-12-31",
-      "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "url_origine": "https://www.concorsipubblici.com/concorsi/gazzetta-ufficiale",
-      "rilevato_il": "2026-12-05",
-      "notifica_topics": [
-        "concorsi_pubblici"
-      ],
-      "hash_contenuto": "8b3bb9a2f054a68ff94b13e662bcfbc60aa687a4"
-    },
-    {
       "id": "gazzetta-via-concorsipubblici-comune-di-tignale-1-istruttore-contabile",
       "nome": "Comune di Tignale, 1 Istruttore contabile",
       "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
@@ -7455,7 +7049,7 @@
       "data_pubblicazione": "2027-02-14",
       "fonte_scraper": "gazzetta-via-concorsipubblici",
       "url_origine": "https://www.concorsipubblici.com/concorsi/gazzetta-ufficiale",
-      "rilevato_il": "2026-12-31",
+      "rilevato_il": "2027-01-01",
       "notifica_topics": [
         "concorsi_pubblici"
       ],
@@ -7506,7 +7100,7 @@
       "data_pubblicazione": "2027-01-11",
       "fonte_scraper": "concorsipubblici-sicilia",
       "url_origine": "https://www.concorsipubblici.com/concorsi/regione/loc/sicilia",
-      "rilevato_il": "2026-12-31",
+      "rilevato_il": "2027-01-01",
       "notifica_topics": [
         "concorsi_pubblici"
       ],
@@ -7766,57 +7360,6 @@
         "concorsi_pubblici"
       ],
       "hash_contenuto": "742fb5a60362abcb16399e9af06744f85426eb51"
-    },
-    {
-      "id": "gazzetta-via-concorsipubblici-comunita-montana-alburni-concorso-per-2-operatori-amministrativi-a-tempo-indeter",
-      "nome": "Comunità Montana Alburni, concorso per 2 operatori amministrativi a tempo indeterminato",
-      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "tipo": "concorso",
-      "aree": [
-        "contabilita",
-        "amministrazione"
-      ],
-      "stato": "chiuso",
-      "sede": "Italia",
-      "modalita": "",
-      "contratto": "",
-      "retribuzione": "",
-      "descrizione_breve": "Comunità Montana Alburni, concorso per 2 operatori amministrativi a tempo indeterminato Ente Comunita Montana Alburni Scadenza 30/12/2026 Scaduto Dettagli Località Salerno Occupazione operatore amministrativo Posti 2 La presente procedura concorsuale è finaliz",
-      "partecipazione": "Verifica i requisiti sull'annuncio ufficiale. Sede indicativa: Italia.",
-      "scadenze": [
-        {
-          "fase": "Invio candidatura",
-          "data": "2026-12-30",
-          "note": ""
-        }
-      ],
-      "requisiti": [
-        "Verificare requisiti sull'annuncio ufficiale"
-      ],
-      "documenti": [
-        "Curriculum aggiornato"
-      ],
-      "profili": [
-        "Profilo contabile/amministrativo"
-      ],
-      "link_ufficiale": "https://www.concorsipubblici.com/comunita-montana-alburni-concorso-operatore-amministrativo-salerno-2026",
-      "checklist": [
-        "Aprire il bando ufficiale e leggere requisiti e riserve",
-        "Verificare titolo di studio e requisiti generali",
-        "Preparare SPID e documentazione",
-        "Presentare domanda (inPA) entro la scadenza"
-      ],
-      "regioni_ammesse": [
-        "tutta_italia"
-      ],
-      "data_pubblicazione": "2026-12-30",
-      "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "url_origine": "https://www.concorsipubblici.com/concorsi/gazzetta-ufficiale",
-      "rilevato_il": "2026-12-31",
-      "notifica_topics": [
-        "concorsi_pubblici"
-      ],
-      "hash_contenuto": "34ac9aa69b8e6da43f4f0adbd98700d59a2d9913"
     },
     {
       "id": "linkedin-orfani-guerra-messina-concorso-per-esami-per-la-copertura-di-n-1-posto-a-t-p-ed-indeterminato-istrutto",
@@ -10148,56 +9691,6 @@
       "hash_contenuto": "30b121470a0e446683182d0f9cf3b6afc1165272"
     },
     {
-      "id": "regione-sicilia-l68-enti-pubblici-messina-graduatorie-provvisorie-enti-pubblici-messina-socialcity-mese-di-luglio-2026-sig",
-      "nome": "graduatorie_provvisorie_enti_pubblici_messina_socialcity_mese_di_luglio_2026_signed.pdf",
-      "ente": "Regione Siciliana — Avviamenti art. 18 (CPI Messina)",
-      "tipo": "categoria_protetta",
-      "aree": [
-        "amministrazione"
-      ],
-      "stato": "aperto",
-      "sede": "Messina",
-      "modalita": "",
-      "contratto": "",
-      "retribuzione": "",
-      "descrizione_breve": "Avviso L.68/99 — CPI Messina e Villafranca Tirrena. graduatorie_provvisorie_enti_pubblici_messina_socialcity_mese_di_luglio_2026_signed.pdf 16-DIC-2026 Graduatorie Provvisorie",
-      "partecipazione": "Verifica i requisiti sull'annuncio ufficiale. Sede indicativa: Messina.",
-      "scadenze": [
-        {
-          "fase": "Fine validità stimata",
-          "data": "2027-01-30",
-          "note": "Calcolata dal titolo/testo del bando"
-        }
-      ],
-      "requisiti": [
-        "Verificare requisiti sull'annuncio ufficiale"
-      ],
-      "documenti": [
-        "Curriculum aggiornato"
-      ],
-      "profili": [
-        "Orfani di guerra equiparati — CPI Messina art. 18"
-      ],
-      "link_ufficiale": "https://www.regione.sicilia.it/system/files/2026-12/graduatorie_provvisorie_enti_pubblici_messina_socialcity_mese_di_luglio_2026_signed.pdf",
-      "checklist": [
-        "Aprire il bando ufficiale e leggere requisiti e riserve",
-        "Verificare titolo di studio e requisiti generali",
-        "Preparare SPID e documentazione",
-        "Presentare domanda (inPA) entro la scadenza"
-      ],
-      "regioni_ammesse": [
-        "sicilia"
-      ],
-      "data_pubblicazione": "",
-      "fonte_scraper": "regione-sicilia-l68-enti-pubblici-messina",
-      "url_origine": "https://www.regione.sicilia.it/istituzioni/regione/strutture-regionali/assessorato-famiglia-politiche-sociali-lavoro/dipartimento-lavoro-impiego-orientamento-servizi-attivita-formative/2026-avviamenti-enti-pubblici-legge-n-681999",
-      "rilevato_il": "2026-12-31",
-      "notifica_topics": [
-        "categorie_protette"
-      ],
-      "hash_contenuto": "f382e653329101fa6417892c58c8654d011d29b0"
-    },
-    {
       "id": "linkedin-orfani-guerra-sicilia-guardia-di-finanza-concorso-per-titoli-ed-esami-per-il-reclutamento-di-n-1-640-a",
       "nome": "Guardia di Finanza. Concorso, per titoli ed esami, per il reclutamento di n. 1.640 allievi finanzieri – anno 2026. — Dipartimento della Funzione Pubblica",
       "ente": "LinkedIn — Orfani di guerra equiparati",
@@ -10706,7 +10199,7 @@
       "data_pubblicazione": "",
       "fonte_scraper": "gazzetta-via-concorsipubblici",
       "url_origine": "https://www.concorsipubblici.com/concorsi/gazzetta-ufficiale",
-      "rilevato_il": "2026-12-31",
+      "rilevato_il": "2027-01-01",
       "notifica_topics": [
         "concorsi_pubblici"
       ],
@@ -10841,7 +10334,7 @@
       "data_pubblicazione": "",
       "fonte_scraper": "concorsipubblici-sicilia",
       "url_origine": "https://www.concorsipubblici.com/concorsi/regione/loc/sicilia",
-      "rilevato_il": "2026-12-31",
+      "rilevato_il": "2027-01-01",
       "notifica_topics": [
         "concorsi_pubblici"
       ],
@@ -11256,7 +10749,7 @@
       "data_pubblicazione": "",
       "fonte_scraper": "gazzetta-via-concorsipubblici",
       "url_origine": "https://www.concorsipubblici.com/concorsi/gazzetta-ufficiale",
-      "rilevato_il": "2026-12-31",
+      "rilevato_il": "2027-01-01",
       "notifica_topics": [
         "concorsi_pubblici"
       ],
@@ -11301,7 +10794,7 @@
       "data_pubblicazione": "",
       "fonte_scraper": "gazzetta-via-concorsipubblici",
       "url_origine": "https://www.concorsipubblici.com/concorsi/gazzetta-ufficiale",
-      "rilevato_il": "2026-12-31",
+      "rilevato_il": "2027-01-01",
       "notifica_topics": [
         "concorsi_pubblici"
       ],
@@ -11436,7 +10929,7 @@
       "data_pubblicazione": "",
       "fonte_scraper": "gazzetta-via-concorsipubblici",
       "url_origine": "https://www.concorsipubblici.com/concorsi/gazzetta-ufficiale",
-      "rilevato_il": "2026-12-31",
+      "rilevato_il": "2027-01-01",
       "notifica_topics": [
         "concorsi_pubblici"
       ],
@@ -11661,7 +11154,7 @@
       "data_pubblicazione": "",
       "fonte_scraper": "concorsipubblici-sicilia",
       "url_origine": "https://www.concorsipubblici.com/concorsi/regione/loc/sicilia",
-      "rilevato_il": "2026-12-31",
+      "rilevato_il": "2027-01-01",
       "notifica_topics": [
         "concorsi_pubblici"
       ],
@@ -12246,7 +11739,7 @@
       "data_pubblicazione": "",
       "fonte_scraper": "gazzetta-via-concorsipubblici",
       "url_origine": "https://www.concorsipubblici.com/concorsi/gazzetta-ufficiale",
-      "rilevato_il": "2026-12-31",
+      "rilevato_il": "2027-01-01",
       "notifica_topics": [
         "concorsi_pubblici"
       ],
@@ -12336,7 +11829,7 @@
       "data_pubblicazione": "",
       "fonte_scraper": "gazzetta-via-concorsipubblici",
       "url_origine": "https://www.concorsipubblici.com/concorsi/gazzetta-ufficiale",
-      "rilevato_il": "2026-12-31",
+      "rilevato_il": "2027-01-01",
       "notifica_topics": [
         "concorsi_pubblici"
       ],
@@ -12516,7 +12009,7 @@
       "data_pubblicazione": "",
       "fonte_scraper": "gazzetta-via-concorsipubblici",
       "url_origine": "https://www.concorsipubblici.com/concorsi/gazzetta-ufficiale",
-      "rilevato_il": "2026-12-31",
+      "rilevato_il": "2027-01-01",
       "notifica_topics": [
         "concorsi_pubblici"
       ],
@@ -13102,7 +12595,7 @@
       "data_pubblicazione": "",
       "fonte_scraper": "gazzetta-via-concorsipubblici",
       "url_origine": "https://www.concorsipubblici.com/concorsi/gazzetta-ufficiale",
-      "rilevato_il": "2026-12-31",
+      "rilevato_il": "2027-01-01",
       "notifica_topics": [
         "concorsi_pubblici"
       ],
@@ -13147,7 +12640,7 @@
       "data_pubblicazione": "",
       "fonte_scraper": "concorsipubblici-sicilia",
       "url_origine": "https://www.concorsipubblici.com/concorsi/regione/loc/sicilia",
-      "rilevato_il": "2026-12-31",
+      "rilevato_il": "2027-01-01",
       "notifica_topics": [
         "concorsi_pubblici"
       ],
@@ -13822,7 +13315,7 @@
       "data_pubblicazione": "",
       "fonte_scraper": "gazzetta-via-concorsipubblici",
       "url_origine": "https://www.concorsipubblici.com/concorsi/gazzetta-ufficiale",
-      "rilevato_il": "2026-12-31",
+      "rilevato_il": "2027-01-01",
       "notifica_topics": [
         "concorsi_pubblici"
       ],
@@ -13912,7 +13405,7 @@
       "data_pubblicazione": "",
       "fonte_scraper": "gazzetta-via-concorsipubblici",
       "url_origine": "https://www.concorsipubblici.com/concorsi/gazzetta-ufficiale",
-      "rilevato_il": "2026-12-31",
+      "rilevato_il": "2027-01-01",
       "notifica_topics": [
         "concorsi_pubblici"
       ],
@@ -14542,7 +14035,7 @@
       "data_pubblicazione": "",
       "fonte_scraper": "gazzetta-via-concorsipubblici",
       "url_origine": "https://www.concorsipubblici.com/concorsi/gazzetta-ufficiale",
-      "rilevato_il": "2026-12-31",
+      "rilevato_il": "2027-01-01",
       "notifica_topics": [
         "concorsi_pubblici"
       ],
@@ -16131,62 +15624,11 @@
       "data_pubblicazione": "2027-01-27",
       "fonte_scraper": "gazzetta-via-concorsipubblici",
       "url_origine": "https://www.concorsipubblici.com/concorsi/gazzetta-ufficiale",
-      "rilevato_il": "2026-12-31",
+      "rilevato_il": "2027-01-01",
       "notifica_topics": [
         "concorsi_pubblici"
       ],
       "hash_contenuto": "248e7830d01035d68da0597e1b638dff806876dd"
-    },
-    {
-      "id": "gazzetta-via-concorsipubblici-provincia-di-catanzaro-1-istruttore-amministratore",
-      "nome": "Provincia di Catanzaro, 1 istruttore amministratore",
-      "ente": "Gazzetta Ufficiale (via ConcorsiPubblici.com)",
-      "tipo": "concorso",
-      "aree": [
-        "contabilita",
-        "amministrazione"
-      ],
-      "stato": "aperto",
-      "sede": "Italia",
-      "modalita": "",
-      "contratto": "",
-      "retribuzione": "",
-      "descrizione_breve": "Provincia di Catanzaro, 1 istruttore amministratore Ente Provincia di Catanzaro Scadenza 31/12/2026 Dettagli Località Catanzaro Occupazione istruttore amministrativo Posti 1 Concorso, per esami, per la copertura di n. 1 unità di personale a tempo indeterminato",
-      "partecipazione": "Verifica i requisiti sull'annuncio ufficiale. Sede indicativa: Italia.",
-      "scadenze": [
-        {
-          "fase": "Invio candidatura",
-          "data": "2026-12-31",
-          "note": ""
-        }
-      ],
-      "requisiti": [
-        "Verificare requisiti sull'annuncio ufficiale"
-      ],
-      "documenti": [
-        "Curriculum aggiornato"
-      ],
-      "profili": [
-        "Profilo contabile/amministrativo"
-      ],
-      "link_ufficiale": "https://www.concorsipubblici.com/provincia-di-catanzaro-concorso-riservato-istruttore-amministrativo-catanzaro-2026-0",
-      "checklist": [
-        "Aprire il bando ufficiale e leggere requisiti e riserve",
-        "Verificare titolo di studio e requisiti generali",
-        "Preparare SPID e documentazione",
-        "Presentare domanda (inPA) entro la scadenza"
-      ],
-      "regioni_ammesse": [
-        "tutta_italia"
-      ],
-      "data_pubblicazione": "2026-12-31",
-      "fonte_scraper": "gazzetta-via-concorsipubblici",
-      "url_origine": "https://www.concorsipubblici.com/concorsi/gazzetta-ufficiale",
-      "rilevato_il": "2026-12-07",
-      "notifica_topics": [
-        "concorsi_pubblici"
-      ],
-      "hash_contenuto": "66cc69e769d6d3f0e3dd7a091f34a44c4c4b8535"
     },
     {
       "id": "gazzetta-via-concorsipubblici-provincia-di-chieti-2-istruttori-amministrativi",
